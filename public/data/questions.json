@@ -1,217 +1,776 @@
 [
   {
     "id": "mod-rust-basic-q-1",
-    "slug": "question-course-1-2",
+    "slug": "question-1",
     "type": "single",
-    "stem": "在学习 [Rust系统编程基础] 的过程里，关于“Rust系统编程基础 环境依赖搭建与运行机制”的核心考点，以下表述最为准确的是？",
+    "stem": "Rust 中声明可变变量的正确写法是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "var x = 5;"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "let mut x = 5;"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "mutable x = 5;"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "let x = 5; 之后可以直接 x = 6;"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“Rust系统编程基础 环境依赖搭建与运行机制”的正确答案为 A。解析：在 Rust系统编程基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "Rust 变量默认不可变，需要 mut 关键字才能修改：let mut x = 5;。默认不可变是 Rust 安全设计的一部分。对不可变绑定重新赋值会编译报错（重新 let 是遮蔽，不是赋值）。",
     "tags": [
-      "Rust系统编程基础",
-      "基础考点"
+      "变量",
+      "可变性"
     ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "difficulty": "easy",
+    "chapter": "mod-rust-basic-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-rust-basic-q-2",
-    "slug": "question-course-1-3",
+    "slug": "question-2",
     "type": "single",
-    "stem": "在学习 [Rust系统编程基础] 的过程里，关于“Rust系统编程基础 配置文件覆盖与属性解析”的核心考点，以下表述最为准确的是？",
+    "stem": "Rust 的包管理与构建工具是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "rustup"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "cargo"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "crates"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "rustc 直接负责依赖管理"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“Rust系统编程基础 配置文件覆盖与属性解析”的正确答案为 A。解析：在 Rust系统编程基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "cargo 负责创建项目、管理依赖（Cargo.toml）、构建、测试与发布。rustup 管理工具链版本；crates.io 是包仓库；rustc 是编译器本身，不管理依赖。",
     "tags": [
-      "Rust系统编程基础",
-      "基础考点"
+      "Cargo",
+      "工具链"
     ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "difficulty": "easy",
+    "chapter": "mod-rust-basic-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-rust-basic-q-3",
-    "slug": "question-course-2-4",
+    "slug": "question-3",
     "type": "single",
-    "stem": "在学习 [Rust系统编程基础] 的过程里，关于“Rust系统编程基础 API 接口规范与数据通信”的核心考点，以下表述最为准确的是？",
+    "stem": "Rust 所有权规则中，下列说法正确的是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "一个值可以同时有多个所有者"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "值的所有者离开作用域时，值被自动释放（drop）"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "所有权转移后原变量仍可正常使用"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "只有堆上的值才有所有者"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“Rust系统编程基础 API 接口规范与数据通信”的正确答案为 A。解析：在 Rust系统编程基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "所有权三规则：每个值有且只有一个所有者；所有者离开作用域值被 drop；所有权可以转移（move），转移后原变量失效（未实现 Copy 的类型）。栈上值同样遵循所有权模型。",
     "tags": [
-      "Rust系统编程基础",
-      "基础考点"
+      "所有权"
     ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "difficulty": "easy",
+    "chapter": "mod-rust-basic-c-3",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-rust-basic-q-4",
-    "slug": "question-course-2-5",
+    "slug": "question-4",
     "type": "single",
-    "stem": "在学习 [Rust系统编程基础] 的过程里，关于“Rust系统编程基础 核心控制器与数据校验机制”的核心考点，以下表述最为准确的是？",
+    "stem": "Rust 中表示\"可能有值也可能无值\"的标准类型是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "null"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "Option<T>"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "Maybe<T>"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "Undefined"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“Rust系统编程基础 核心控制器与数据校验机制”的正确答案为 A。解析：在 Rust系统编程基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "Rust 没有 null，用 Option<T>（Some(T) 或 None）在类型层面表达值可能缺失，编译器强制处理 None 分支，消除空指针类错误。Maybe 是 Haskell 的叫法。",
     "tags": [
-      "Rust系统编程基础",
-      "基础考点"
+      "Option",
+      "类型系统"
     ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "difficulty": "easy",
+    "chapter": "mod-rust-basic-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-rust-basic-q-5",
-    "slug": "question-course-3-6",
+    "slug": "question-5",
     "type": "single",
-    "stem": "在学习 [Rust系统编程基础] 的过程里，关于“Rust系统编程基础 缓存优化与垃圾回收调优”的核心考点，以下表述最为准确的是？",
+    "stem": "&str 与 String 的关系，下列说法正确的是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "两者完全等价，可互换使用"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "String 是拥有所有权的可增长堆字符串，&str 是对 UTF-8 字符串数据的借用切片"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "&str 存储在堆上且可变"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "String 只能存储 ASCII 字符"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“Rust系统编程基础 缓存优化与垃圾回收调优”的正确答案为 A。解析：在 Rust系统编程基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "String 拥有其堆上缓冲区、可增长；&str 是不可变借用的字符串切片（可指向字面量、String 的一部分等）。两者都保证 UTF-8 编码，都不限于 ASCII。",
     "tags": [
-      "Rust系统编程基础",
-      "基础考点"
+      "字符串",
+      "切片"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-rust-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-6",
+    "slug": "question-6",
+    "type": "single",
+    "stem": "以下代码为何无法通过编译？\n\nlet mut s = String::from(\"hello\");\nlet r1 = &mut s;\nlet r2 = &mut s;\nprintln!(\"{} {}\", r1, r2);",
+    "options": [
+      {
+        "key": "A",
+        "text": "String 不允许被借用"
+      },
+      {
+        "key": "B",
+        "text": "同一作用域内对同一值同时存在两个可变借用，违反借用规则"
+      },
+      {
+        "key": "C",
+        "text": "可变借用必须使用 unsafe 块"
+      },
+      {
+        "key": "D",
+        "text": "println! 不能打印引用"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "借用检查器规定：同一时刻要么任意多个不可变借用，要么恰好一个可变借用，二者不可共存。两个 &mut s 同时存活（都在 println! 中使用）违反该规则，编译期即被拒绝，从根源防止数据竞争。",
+    "tags": [
+      "借用检查",
+      "可变引用"
     ],
     "difficulty": "medium",
-    "chapter": "course-3",
+    "chapter": "mod-rust-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-7",
+    "slug": "question-7",
+    "type": "single",
+    "stem": "关于生命周期标注 fn longest<'a>(x: &'a str, y: &'a str) -> &'a str，正确的理解是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "'a 会让 x 和 y 活得一样久"
+      },
+      {
+        "key": "B",
+        "text": "返回引用的存活期不能超过 x 与 y 中较短的那个生命周期"
+      },
+      {
+        "key": "C",
+        "text": "'a 是运行时检查的标记"
+      },
+      {
+        "key": "D",
+        "text": "生命周期标注会改变程序的运行行为"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "生命周期标注只是向编译器描述引用之间的约束关系：返回值的生命周期取两个入参生命周期的交集（较短者）。它不改变任何实际存活时间，也纯属编译期检查，零运行时开销。",
+    "tags": [
+      "生命周期"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-rust-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-8",
+    "slug": "question-8",
+    "type": "single",
+    "stem": "Result<T, E> 类型配合 ? 运算符的作用是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "? 会在出错时 panic 终止程序"
+      },
+      {
+        "key": "B",
+        "text": "? 在 Err 时提前返回错误（可经 From 转换），在 Ok 时取出内部值继续执行"
+      },
+      {
+        "key": "C",
+        "text": "? 只能用于 main 函数"
+      },
+      {
+        "key": "D",
+        "text": "? 会忽略所有错误继续运行"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "? 是错误传播语法糖：遇 Err(e) 时执行 return Err(From::from(e))，遇 Ok(v) 时求值为 v。可用于任何返回 Result/Option（或实现 Try）的函数。panic 的是 unwrap/expect，不是 ?。",
+    "tags": [
+      "错误处理",
+      "Result"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-rust-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-9",
+    "slug": "question-9",
+    "type": "single",
+    "stem": "trait 对象 Box<dyn Trait> 与泛型约束 T: Trait 的主要区别是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "两者生成的代码完全相同"
+      },
+      {
+        "key": "B",
+        "text": "泛型是编译期单态化静态分发，trait 对象通过虚表在运行时动态分发"
+      },
+      {
+        "key": "C",
+        "text": "trait 对象性能总是更好"
+      },
+      {
+        "key": "D",
+        "text": "泛型只能用于函数，不能用于结构体"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "泛型在编译期为每个具体类型生成专门代码（单态化），调用是静态分发、可内联；Box<dyn Trait> 用胖指针携带 vtable 运行时查找方法，灵活（可异构集合）但有间接调用开销且要求对象安全。泛型同样适用于结构体和枚举。",
+    "tags": [
+      "泛型",
+      "trait对象",
+      "动态分发"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-rust-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-10",
+    "slug": "question-10",
+    "type": "single",
+    "stem": "需要在多个线程间共享可变状态时，Rust 中惯用的类型组合是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rc<RefCell<T>>"
+      },
+      {
+        "key": "B",
+        "text": "Arc<Mutex<T>>"
+      },
+      {
+        "key": "C",
+        "text": "Box<T>"
+      },
+      {
+        "key": "D",
+        "text": "&mut T 直接跨线程传递"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Arc 提供线程安全的原子引用计数共享所有权，Mutex 提供互斥的内部可变性，组合满足 Send/Sync 约束。Rc/RefCell 非线程安全（编译器会拒绝跨线程）；&mut T 无法同时给多个线程。",
+    "tags": [
+      "并发",
+      "Arc",
+      "Mutex"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-rust-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-11",
+    "slug": "question-11",
+    "type": "single",
+    "stem": "关于 Copy 与 Clone trait，下列说法正确的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "实现了 Clone 的类型赋值时自动深拷贝"
+      },
+      {
+        "key": "B",
+        "text": "Copy 类型（如 i32）赋值时按位复制，原变量仍然可用；String 未实现 Copy，赋值会发生 move"
+      },
+      {
+        "key": "C",
+        "text": "String 实现了 Copy"
+      },
+      {
+        "key": "D",
+        "text": "Copy 与 Clone 互斥，不能同时实现"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Copy 是标记 trait，赋值/传参时按位复制而非 move，i32、bool、char 及全 Copy 字段的类型可实现；String 管理堆内存只能 Clone（显式 .clone()）不能 Copy。Copy 要求同时实现 Clone，两者不互斥；Clone 也须显式调用，赋值不会自动 clone。",
+    "tags": [
+      "Copy",
+      "Clone",
+      "所有权"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-rust-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-12",
+    "slug": "question-12",
+    "type": "single",
+    "stem": "match 表达式匹配枚举时，Rust 编译器提供的重要保证是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "允许遗漏分支，运行时报错"
+      },
+      {
+        "key": "B",
+        "text": "穷尽性检查：必须覆盖所有变体（或用 _ 兜底），否则编译失败"
+      },
+      {
+        "key": "C",
+        "text": "分支顺序不影响匹配结果，编译器会自动排序"
+      },
+      {
+        "key": "D",
+        "text": "match 只能匹配数字"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "match 必须穷尽所有可能模式，新增枚举变体后所有未覆盖的 match 都会编译报错，这使重构非常安全。匹配按分支书写顺序自上而下进行；match 可匹配任何类型的模式。",
+    "tags": [
+      "match",
+      "枚举",
+      "模式匹配"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-rust-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-13",
+    "slug": "question-13",
+    "type": "single",
+    "stem": "以下代码为何被编译器拒绝？\n\nlet mut v = vec![1, 2, 3];\nlet first = &v[0];\nv.push(4);\nprintln!(\"{}\", first);",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vec 不支持 push"
+      },
+      {
+        "key": "B",
+        "text": "push 需要 &mut v，而 first 的不可变借用仍然存活，违反借用规则（防止扩容导致悬垂引用）"
+      },
+      {
+        "key": "C",
+        "text": "&v[0] 语法错误，必须用 v.get(0)"
+      },
+      {
+        "key": "D",
+        "text": "println! 会转移 v 的所有权"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "first 是对 v 内部元素的不可变借用，push 需要可变借用且可能触发扩容重新分配内存，使 first 悬垂。借用检查器禁止可变借用与存活的不可变借用共存，把潜在的 use-after-free 消灭在编译期。",
+    "tags": [
+      "借用检查",
+      "Vec",
+      "内存安全"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-rust-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-14",
+    "slug": "question-14",
+    "type": "single",
+    "stem": "关于 async Rust，下列说法正确的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "async fn 被调用时立即开始执行函数体"
+      },
+      {
+        "key": "B",
+        "text": "async fn 返回一个惰性的 Future，只有被 executor 轮询（poll/await）时才推进执行"
+      },
+      {
+        "key": "C",
+        "text": "标准库内置了默认的异步运行时"
+      },
+      {
+        "key": "D",
+        "text": "await 会阻塞整个 OS 线程直到完成"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Rust 的 Future 是惰性的：调用 async fn 只是构造状态机，不执行任何代码，必须交给 Tokio/async-std 等运行时轮询。标准库只定义 Future trait 不含运行时；.await 挂起当前任务并让出线程，供 executor 调度其他任务，并不阻塞 OS 线程。",
+    "tags": [
+      "异步",
+      "Future",
+      "Tokio"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-rust-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-15",
+    "slug": "question-15",
+    "type": "multiple",
+    "stem": "下列哪些是 Rust 语言的设计目标或核心特性？",
+    "options": [
+      {
+        "key": "A",
+        "text": "无垃圾回收器的内存安全"
+      },
+      {
+        "key": "B",
+        "text": "零成本抽象"
+      },
+      {
+        "key": "C",
+        "text": "编译期防止数据竞争"
+      },
+      {
+        "key": "D",
+        "text": "依赖运行时解释执行"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Rust 通过所有权/借用在编译期保证内存安全与无数据竞争，无需 GC；泛型、迭代器等抽象编译后与手写底层代码同等高效（零成本抽象）。Rust 编译为本地机器码，不是解释执行，D 错误。",
+    "tags": [
+      "语言特性"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-rust-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-16",
+    "slug": "question-16",
+    "type": "multiple",
+    "stem": "关于 Rust 的枚举与模式匹配，下列说法正确的有哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "枚举变体可以携带不同类型的数据，如 enum Msg { Quit, Move { x: i32, y: i32 } }"
+      },
+      {
+        "key": "B",
+        "text": "if let 适合只关心一种模式的场景"
+      },
+      {
+        "key": "C",
+        "text": "Option<T> 本质上就是一个标准库定义的枚举"
+      },
+      {
+        "key": "D",
+        "text": "match 的每个分支可以返回不同类型的值"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Rust 枚举是代数数据类型，变体可携带数据；if let 是单模式匹配的简写；Option 定义为 enum Option<T> { Some(T), None }。match 作为表达式，所有分支必须返回同一类型（或发散），D 错误。",
+    "tags": [
+      "枚举",
+      "模式匹配"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-rust-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-17",
+    "slug": "question-17",
+    "type": "multiple",
+    "stem": "关于智能指针，下列说法正确的有哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "Box<T> 把值放到堆上，适合递归类型和大对象转移"
+      },
+      {
+        "key": "B",
+        "text": "Rc<T> 通过引用计数实现单线程内的多所有权"
+      },
+      {
+        "key": "C",
+        "text": "RefCell<T> 把借用规则的检查推迟到运行时，违规时 panic"
+      },
+      {
+        "key": "D",
+        "text": "Rc<T> 可以安全地在线程间传递"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Box 提供堆分配与唯一所有权；Rc 用于单线程共享所有权；RefCell 提供内部可变性，borrow/borrow_mut 在运行时检查，冲突即 panic。Rc 的计数非原子操作，未实现 Send，跨线程需用 Arc，D 错误。",
+    "tags": [
+      "智能指针",
+      "Box",
+      "Rc",
+      "RefCell"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-rust-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-18",
+    "slug": "question-18",
+    "type": "multiple",
+    "stem": "关于 unsafe Rust，下列说法正确的有哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "unsafe 块中可以解引用裸指针、调用 unsafe 函数"
+      },
+      {
+        "key": "B",
+        "text": "unsafe 并不会关闭借用检查器，引用规则依然生效"
+      },
+      {
+        "key": "C",
+        "text": "调用 C 库的 FFI 函数必须在 unsafe 中进行"
+      },
+      {
+        "key": "D",
+        "text": "写了 unsafe 就意味着程序一定存在未定义行为"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "unsafe 解锁五种超能力（解引用裸指针、调用 unsafe 函数/FFI、访问可变静态变量、实现 unsafe trait、访问 union 字段），但借用检查等其余规则仍然生效。unsafe 表示\"程序员负责维护安全不变量\"，正确使用不产生 UB，D 错误。",
+    "tags": [
+      "unsafe",
+      "FFI"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-rust-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-19",
+    "slug": "question-19",
+    "type": "judge",
+    "stem": "Rust 中变量默认是不可变的，这有助于编译器优化并减少意外修改带来的 bug。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。默认不可变是 Rust 的核心设计，想修改必须显式写 mut，使代码的可变性一目了然，也让编译器能做更激进的检查与优化。",
+    "tags": [
+      "可变性"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-rust-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-20",
+    "slug": "question-20",
+    "type": "judge",
+    "stem": "Cargo.toml 用于声明项目元信息与依赖，而 Cargo.lock 记录实际解析出的精确依赖版本。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。Cargo.toml 写语义化版本需求（如 serde = \"1\"），Cargo.lock 锁定构建时解析出的确切版本，保证可复现构建。应用程序应提交 lock 文件。",
+    "tags": [
+      "Cargo",
+      "依赖管理"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-rust-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-21",
+    "slug": "question-21",
+    "type": "judge",
+    "stem": "在 Rust 中，发生所有权转移（move）后，原变量仍然可以继续读取，只是不能修改。",
+    "options": [],
+    "answer": [
+      "F"
+    ],
+    "explanation": "错误。move 之后原变量完全失效，任何使用（包括读取）都会导致编译错误 \"value borrowed here after move\"。只有实现 Copy 的类型赋值后原变量才仍可用。",
+    "tags": [
+      "所有权",
+      "move"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-rust-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-22",
+    "slug": "question-22",
+    "type": "judge",
+    "stem": "Rust 的迭代器适配器（如 map、filter）是惰性的，只有在被 collect、for 等消费者驱动时才真正执行。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。适配器只是构造新的迭代器结构体，不做任何计算；直到 collect/sum/for 循环等消费适配器调用 next() 才逐个求值。编译器可将整条链优化到与手写循环同速。",
+    "tags": [
+      "迭代器",
+      "惰性求值"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-rust-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-rust-basic-q-23",
+    "slug": "question-23",
+    "type": "short",
+    "stem": "简述 Rust 借用规则的两条核心限制，以及它们防止了什么问题。",
+    "options": [],
+    "answer": [
+      "同一时刻要么多个不可变借用要么一个可变借用，且引用必须始终有效；防止数据竞争和悬垂引用|任意时刻可变借用唯一且与不可变借用互斥，引用不能比数据活得久，从而在编译期杜绝数据竞争与use-after-free"
+    ],
+    "explanation": "两条规则：(1) 同一时刻对同一数据要么有任意多个不可变引用，要么只有一个可变引用；(2) 引用的生命周期不得超过被引用数据。前者在编译期消除数据竞争（写-写、读-写冲突），后者杜绝悬垂引用/释放后使用。",
+    "tags": [
+      "借用检查",
+      "内存安全"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-rust-basic-c-2",
     "knowledge_points": [],
     "estimated_time": 5
   },
   {
-    "id": "mod-rust-basic-q-6",
-    "slug": "question-course-3-7",
-    "type": "single",
-    "stem": "在学习 [Rust系统编程基础] 的过程里，关于“Rust系统编程基础 可观测性日志与分布式链路监控”的核心考点，以下表述最为准确的是？",
-    "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
-    ],
+    "id": "mod-rust-basic-q-24",
+    "slug": "question-24",
+    "type": "short",
+    "stem": "简述 Send 与 Sync 两个标记 trait 的含义，并各举一个未实现该 trait 的典型类型。",
+    "options": [],
     "answer": [
-      "0"
+      "Send表示所有权可安全转移到另一线程（Rc未实现），Sync表示&T可安全被多线程共享（RefCell未实现）|Send=可跨线程移动所有权，Sync=可跨线程共享引用；Rc<T>非Send，RefCell<T>/Cell<T>非Sync"
     ],
-    "explanation": "关于“Rust系统编程基础 可观测性日志与分布式链路监控”的正确答案为 A。解析：在 Rust系统编程基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "Send：类型的值可以安全地把所有权转移到另一个线程；Sync：&T 可以安全地被多个线程同时持有（T 为 Sync 当且仅当 &T 为 Send）。Rc<T> 的引用计数非原子，非 Send/Sync；RefCell<T> 的运行时借用计数非线程安全，是 Send 但非 Sync。这两个 trait 由编译器自动推导，是 Rust 无数据竞争保证的基石。",
     "tags": [
-      "Rust系统编程基础",
-      "基础考点"
+      "并发",
+      "Send",
+      "Sync"
     ],
-    "difficulty": "medium",
-    "chapter": "course-3",
+    "difficulty": "hard",
+    "chapter": "mod-rust-basic-c-3",
     "knowledge_points": [],
     "estimated_time": 5
   }

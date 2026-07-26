@@ -1,9 +1,9 @@
 [
   {
     "id": "mod-rust-basic-exam-1",
-    "slug": "final-exam",
-    "title": "Rust系统编程基础 核心期末综合自测",
-    "summary": "全面检验您对 Rust系统编程基础 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "Rust 基础入门测验",
+    "summary": "覆盖变量可变性、所有权入门、Option、字符串与 Cargo 工具链等基础知识。",
     "difficulty": "easy",
     "questionIds": [
       "mod-rust-basic-q-1",
@@ -11,21 +11,56 @@
       "mod-rust-basic-q-3",
       "mod-rust-basic-q-4",
       "mod-rust-basic-q-5",
-      "mod-rust-basic-q-6"
+      "mod-rust-basic-q-15",
+      "mod-rust-basic-q-19",
+      "mod-rust-basic-q-20",
+      "mod-rust-basic-q-8",
+      "mod-rust-basic-q-12"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-rust-basic-exam-2",
-    "slug": "basic-exam",
-    "title": "Rust系统编程基础 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "Rust 进阶强化测验",
+    "summary": "聚焦借用检查、生命周期、错误处理、泛型与 trait 对象、并发原语等核心机制。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-rust-basic-q-1",
-      "mod-rust-basic-q-2",
-      "mod-rust-basic-q-3"
+      "mod-rust-basic-q-6",
+      "mod-rust-basic-q-7",
+      "mod-rust-basic-q-8",
+      "mod-rust-basic-q-9",
+      "mod-rust-basic-q-10",
+      "mod-rust-basic-q-11",
+      "mod-rust-basic-q-16",
+      "mod-rust-basic-q-17",
+      "mod-rust-basic-q-21",
+      "mod-rust-basic-q-22",
+      "mod-rust-basic-q-23"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-rust-basic-exam-3",
+    "slug": "final-exam",
+    "title": "Rust 综合模拟考试",
+    "summary": "综合考查借用检查疑难场景、async、unsafe 与 Send/Sync，模拟真实工程难度。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-rust-basic-q-6",
+      "mod-rust-basic-q-7",
+      "mod-rust-basic-q-9",
+      "mod-rust-basic-q-13",
+      "mod-rust-basic-q-14",
+      "mod-rust-basic-q-16",
+      "mod-rust-basic-q-18",
+      "mod-rust-basic-q-21",
+      "mod-rust-basic-q-22",
+      "mod-rust-basic-q-23",
+      "mod-rust-basic-q-24",
+      "mod-rust-basic-q-10"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60
