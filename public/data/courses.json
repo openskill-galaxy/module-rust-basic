@@ -1,71 +1,74 @@
 [
   {
     "id": "mod-rust-basic-c-1",
-    "title": "Rust系统编程基础 架构原理与初始化",
+    "title": "变量可变性与所有权转移 / 引用借用与生命周期",
     "slug": "course-1",
-    "summary": "深度探索 Rust系统编程基础 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖变量、可变性、所有权、move、借用检查、可变引用、生命周期。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 60,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-rust-basic-l-1",
       "mod-rust-basic-l-2"
     ],
     "tags": [
-      "Rust",
-      "系统编程",
+      "变量",
+      "可变性",
       "所有权",
-      "借用",
-      "生命周期",
-      "Trait",
-      "并发",
-      "异步"
+      "move",
+      "借用检查",
+      "可变引用",
+      "生命周期"
     ]
   },
   {
     "id": "mod-rust-basic-c-2",
-    "title": "Rust系统编程基础 核心机制与开发实战",
+    "title": "用枚举与模式匹配表达状态 / 通过 Result 传播错误",
     "slug": "course-2",
-    "summary": "掌握 Rust系统编程基础 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖Option、类型系统、match、枚举、模式匹配、错误处理、Result。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 60,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-rust-basic-l-3",
       "mod-rust-basic-l-4"
     ],
     "tags": [
-      "Rust",
-      "系统编程",
-      "所有权",
-      "借用",
-      "生命周期",
-      "Trait",
-      "并发",
-      "异步"
+      "Option",
+      "类型系统",
+      "match",
+      "枚举",
+      "模式匹配",
+      "错误处理",
+      "Result"
     ]
   },
   {
     "id": "mod-rust-basic-c-3",
-    "title": "Rust系统编程基础 高级优化与生产部署",
+    "title": "泛型与 trait 对象 / 并发共享与异步任务",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖泛型、trait对象、动态分发、智能指针、Box、Rc、RefCell、并发。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 60,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-rust-basic-l-5",
       "mod-rust-basic-l-6"
     ],
     "tags": [
-      "Rust",
-      "系统编程",
-      "所有权",
-      "借用",
-      "生命周期",
-      "Trait",
+      "泛型",
+      "trait对象",
+      "动态分发",
+      "智能指针",
+      "Box",
+      "Rc",
+      "RefCell",
       "并发",
-      "异步"
+      "Arc",
+      "Mutex",
+      "异步",
+      "Future",
+      "Tokio"
     ]
   }
 ]

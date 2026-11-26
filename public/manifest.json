@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "Rust系统编程基础",
+  "name": "OpenSkill Galaxy — Rust系统编程基础",
+  "description": "面向系统编程后端云原生和安全编程学习者的Rust语法所有权借用生命周期结构体枚举错误处理泛型Trait并发展与项目实战训练。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-rust-basic/",
+  "scope": "/module-rust-basic/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

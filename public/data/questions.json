@@ -68,7 +68,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-rust-basic-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "rs-kp-0013"
+    ],
     "estimated_time": 3
   },
   {
@@ -103,7 +105,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-rust-basic-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "rs-kp-0002"
+    ],
     "estimated_time": 3
   },
   {
@@ -138,7 +142,7 @@
       "类型系统"
     ],
     "difficulty": "easy",
-    "chapter": "mod-rust-basic-c-1",
+    "chapter": "mod-rust-basic-c-2",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -210,7 +214,7 @@
       "可变引用"
     ],
     "difficulty": "medium",
-    "chapter": "mod-rust-basic-c-3",
+    "chapter": "mod-rust-basic-c-1",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -246,7 +250,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-rust-basic-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "rs-kp-0004"
+    ],
     "estimated_time": 3
   },
   {
@@ -282,7 +288,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-rust-basic-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "rs-kp-0008"
+    ],
     "estimated_time": 3
   },
   {
@@ -319,7 +327,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-rust-basic-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "rs-kp-0010"
+    ],
     "estimated_time": 3
   },
   {
@@ -355,8 +365,10 @@
       "Mutex"
     ],
     "difficulty": "medium",
-    "chapter": "mod-rust-basic-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-rust-basic-c-3",
+    "knowledge_points": [
+      "rs-kp-0014"
+    ],
     "estimated_time": 3
   },
   {
@@ -393,7 +405,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-rust-basic-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "rs-kp-0002"
+    ],
     "estimated_time": 3
   },
   {
@@ -429,8 +443,11 @@
       "模式匹配"
     ],
     "difficulty": "medium",
-    "chapter": "mod-rust-basic-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-rust-basic-c-2",
+    "knowledge_points": [
+      "rs-kp-0007",
+      "rs-kp-0006"
+    ],
     "estimated_time": 3
   },
   {
@@ -503,8 +520,10 @@
       "Tokio"
     ],
     "difficulty": "hard",
-    "chapter": "mod-rust-basic-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-rust-basic-c-3",
+    "knowledge_points": [
+      "rs-kp-0015"
+    ],
     "estimated_time": 3
   },
   {
@@ -578,8 +597,10 @@
       "模式匹配"
     ],
     "difficulty": "medium",
-    "chapter": "mod-rust-basic-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-rust-basic-c-2",
+    "knowledge_points": [
+      "rs-kp-0006"
+    ],
     "estimated_time": 3
   },
   {
@@ -618,7 +639,7 @@
       "RefCell"
     ],
     "difficulty": "medium",
-    "chapter": "mod-rust-basic-c-2",
+    "chapter": "mod-rust-basic-c-3",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -694,7 +715,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-rust-basic-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "rs-kp-0013"
+    ],
     "estimated_time": 3
   },
   {
@@ -712,8 +735,10 @@
       "move"
     ],
     "difficulty": "medium",
-    "chapter": "mod-rust-basic-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-rust-basic-c-1",
+    "knowledge_points": [
+      "rs-kp-0002"
+    ],
     "estimated_time": 3
   },
   {
@@ -732,7 +757,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-rust-basic-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "rs-kp-0012"
+    ],
     "estimated_time": 3
   },
   {
@@ -771,7 +798,9 @@
     ],
     "difficulty": "hard",
     "chapter": "mod-rust-basic-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "rs-kp-0014"
+    ],
     "estimated_time": 5
   }
 ]

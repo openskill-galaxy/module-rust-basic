@@ -3,66 +3,105 @@
     "id": "mod-rust-basic-l-1",
     "courseId": "mod-rust-basic-c-1",
     "order": 1,
-    "title": "Rust系统编程基础 环境依赖搭建与运行机制",
+    "title": "变量可变性与所有权转移",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# Rust系统编程基础 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `Rust系统编程基础` 的开发实践中，`Rust系统编程基础 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Rust系统编程基础 生产实践示例\nconsole.log(\"Initializing Rust系统编程基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括变量、可变性、所有权、move。",
+    "contentMarkdown": "## 例题1 · 可变性\n\nRust 中声明可变变量的正确写法是？\n\n- A. var x = 5;\n- B. let mut x = 5;\n- C. mutable x = 5;\n- D. let x = 5; 之后可以直接 x = 6;\n\n**参考答案**　B\n\nRust 变量默认不可变，需要 mut 关键字才能修改：let mut x = 5;。默认不可变是 Rust 安全设计的一部分。对不可变绑定重新赋值会编译报错（重新 let 是遮蔽，不是赋值）。\n\n## 例题2 · move\n\n在 Rust 中，发生所有权转移（move）后，原变量仍然可以继续读取，只是不能修改。\n\n**参考答案**　错误\n\n错误。move 之后原变量完全失效，任何使用（包括读取）都会导致编译错误 \"value borrowed here after move\"。只有实现 Copy 的类型赋值后原变量才仍可用。",
+    "knowledgePoints": [
+      "rs-kp-0002"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-rust-basic-q-1",
+      "mod-rust-basic-q-21"
+    ]
   },
   {
     "id": "mod-rust-basic-l-2",
     "courseId": "mod-rust-basic-c-1",
     "order": 2,
-    "title": "Rust系统编程基础 配置文件覆盖与属性解析",
+    "title": "引用借用与生命周期",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# Rust系统编程基础 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `Rust系统编程基础` 的开发实践中，`Rust系统编程基础 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Rust系统编程基础 生产实践示例\nconsole.log(\"Initializing Rust系统编程基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括借用检查、可变引用、生命周期。",
+    "contentMarkdown": "## 例题1 · 可变引用\n\n以下代码为何无法通过编译？\n\nlet mut s = String::from(\"hello\");\nlet r1 = &mut s;\nlet r2 = &mut s;\nprintln!(\"{} {}\", r1, r2);\n\n- A. String 不允许被借用\n- B. 同一作用域内对同一值同时存在两个可变借用，违反借用规则\n- C. 可变借用必须使用 unsafe 块\n- D. println! 不能打印引用\n\n**参考答案**　B\n\n借用检查器规定：同一时刻要么任意多个不可变借用，要么恰好一个可变借用，二者不可共存。两个 &mut s 同时存活（都在 println! 中使用）违反该规则，编译期即被拒绝，从根源防止数据竞争。\n\n## 例题2 · 生命周期\n\n关于生命周期标注 fn longest<'a>(x: &'a str, y: &'a str) -> &'a str，正确的理解是？\n\n- A. 'a 会让 x 和 y 活得一样久\n- B. 返回引用的存活期不能超过 x 与 y 中较短的那个生命周期\n- C. 'a 是运行时检查的标记\n- D. 生命周期标注会改变程序的运行行为\n\n**参考答案**　B\n\n生命周期标注只是向编译器描述引用之间的约束关系：返回值的生命周期取两个入参生命周期的交集（较短者）。它不改变任何实际存活时间，也纯属编译期检查，零运行时开销。",
+    "knowledgePoints": [
+      "rs-kp-0004"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-rust-basic-q-6",
+      "mod-rust-basic-q-7"
+    ]
   },
   {
     "id": "mod-rust-basic-l-3",
     "courseId": "mod-rust-basic-c-2",
     "order": 1,
-    "title": "Rust系统编程基础 API 接口规范与数据通信",
+    "title": "用枚举与模式匹配表达状态",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# Rust系统编程基础 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `Rust系统编程基础` 的开发实践中，`Rust系统编程基础 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Rust系统编程基础 生产实践示例\nconsole.log(\"Initializing Rust系统编程基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括Option、类型系统、match、枚举、模式匹配。",
+    "contentMarkdown": "## 例题1 · 类型系统\n\nRust 中表示\"可能有值也可能无值\"的标准类型是？\n\n- A. null\n- B. Option<T>\n- C. Maybe<T>\n- D. Undefined\n\n**参考答案**　B\n\nRust 没有 null，用 Option<T>（Some(T) 或 None）在类型层面表达值可能缺失，编译器强制处理 None 分支，消除空指针类错误。Maybe 是 Haskell 的叫法。\n\n## 例题2 · 模式匹配\n\nmatch 表达式匹配枚举时，Rust 编译器提供的重要保证是？\n\n- A. 允许遗漏分支，运行时报错\n- B. 穷尽性检查：必须覆盖所有变体（或用 _ 兜底），否则编译失败\n- C. 分支顺序不影响匹配结果，编译器会自动排序\n- D. match 只能匹配数字\n\n**参考答案**　B\n\nmatch 必须穷尽所有可能模式，新增枚举变体后所有未覆盖的 match 都会编译报错，这使重构非常安全。匹配按分支书写顺序自上而下进行；match 可匹配任何类型的模式。",
+    "knowledgePoints": [
+      "rs-kp-0007",
+      "rs-kp-0006"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-rust-basic-q-4",
+      "mod-rust-basic-q-12"
+    ]
   },
   {
     "id": "mod-rust-basic-l-4",
     "courseId": "mod-rust-basic-c-2",
     "order": 2,
-    "title": "Rust系统编程基础 核心控制器与数据校验机制",
+    "title": "通过 Result 传播错误",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# Rust系统编程基础 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `Rust系统编程基础` 的开发实践中，`Rust系统编程基础 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Rust系统编程基础 生产实践示例\nconsole.log(\"Initializing Rust系统编程基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括错误处理、Result、枚举、模式匹配。",
+    "contentMarkdown": "## 例题1 · Result\n\nResult<T, E> 类型配合 ? 运算符的作用是？\n\n- A. ? 会在出错时 panic 终止程序\n- B. ? 在 Err 时提前返回错误（可经 From 转换），在 Ok 时取出内部值继续执行\n- C. ? 只能用于 main 函数\n- D. ? 会忽略所有错误继续运行\n\n**参考答案**　B\n\n? 是错误传播语法糖：遇 Err(e) 时执行 return Err(From::from(e))，遇 Ok(v) 时求值为 v。可用于任何返回 Result/Option（或实现 Try）的函数。panic 的是 unwrap/expect，不是 ?。\n\n## 例题2 · 模式匹配\n\n关于 Rust 的枚举与模式匹配，下列说法正确的有哪些？\n\n- A. 枚举变体可以携带不同类型的数据，如 enum Msg { Quit, Move { x: i32, y: i32 } }\n- B. if let 适合只关心一种模式的场景\n- C. Option<T> 本质上就是一个标准库定义的枚举\n- D. match 的每个分支可以返回不同类型的值\n\n**参考答案**　A、B、C\n\nRust 枚举是代数数据类型，变体可携带数据；if let 是单模式匹配的简写；Option 定义为 enum Option<T> { Some(T), None }。match 作为表达式，所有分支必须返回同一类型（或发散），D 错误。",
+    "knowledgePoints": [
+      "rs-kp-0008",
+      "rs-kp-0006"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-rust-basic-q-8",
+      "mod-rust-basic-q-16"
+    ]
   },
   {
     "id": "mod-rust-basic-l-5",
     "courseId": "mod-rust-basic-c-3",
     "order": 1,
-    "title": "Rust系统编程基础 缓存优化与垃圾回收调优",
+    "title": "泛型与 trait 对象",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# Rust系统编程基础 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `Rust系统编程基础` 的开发实践中，`Rust系统编程基础 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Rust系统编程基础 生产实践示例\nconsole.log(\"Initializing Rust系统编程基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括泛型、trait对象、动态分发、智能指针、Box、Rc、RefCell。",
+    "contentMarkdown": "## 例题1 · 动态分发\n\ntrait 对象 Box<dyn Trait> 与泛型约束 T: Trait 的主要区别是？\n\n- A. 两者生成的代码完全相同\n- B. 泛型是编译期单态化静态分发，trait 对象通过虚表在运行时动态分发\n- C. trait 对象性能总是更好\n- D. 泛型只能用于函数，不能用于结构体\n\n**参考答案**　B\n\n泛型在编译期为每个具体类型生成专门代码（单态化），调用是静态分发、可内联；Box<dyn Trait> 用胖指针携带 vtable 运行时查找方法，灵活（可异构集合）但有间接调用开销且要求对象安全。泛型同样适用于结构体和枚举。\n\n## 例题2 · RefCell\n\n关于智能指针，下列说法正确的有哪些？\n\n- A. Box<T> 把值放到堆上，适合递归类型和大对象转移\n- B. Rc<T> 通过引用计数实现单线程内的多所有权\n- C. RefCell<T> 把借用规则的检查推迟到运行时，违规时 panic\n- D. Rc<T> 可以安全地在线程间传递\n\n**参考答案**　A、B、C\n\nBox 提供堆分配与唯一所有权；Rc 用于单线程共享所有权；RefCell 提供内部可变性，borrow/borrow_mut 在运行时检查，冲突即 panic。Rc 的计数非原子操作，未实现 Send，跨线程需用 Arc，D 错误。",
+    "knowledgePoints": [
+      "rs-kp-0010"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-rust-basic-q-9",
+      "mod-rust-basic-q-17"
+    ]
   },
   {
     "id": "mod-rust-basic-l-6",
     "courseId": "mod-rust-basic-c-3",
     "order": 2,
-    "title": "Rust系统编程基础 可观测性日志与分布式链路监控",
+    "title": "并发共享与异步任务",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# Rust系统编程基础 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `Rust系统编程基础` 的开发实践中，`Rust系统编程基础 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Rust系统编程基础 生产实践示例\nconsole.log(\"Initializing Rust系统编程基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括并发、Arc、Mutex、异步、Future、Tokio。",
+    "contentMarkdown": "## 例题1 · Mutex\n\n需要在多个线程间共享可变状态时，Rust 中惯用的类型组合是？\n\n- A. Rc<RefCell<T>>\n- B. Arc<Mutex<T>>\n- C. Box<T>\n- D. &mut T 直接跨线程传递\n\n**参考答案**　B\n\nArc 提供线程安全的原子引用计数共享所有权，Mutex 提供互斥的内部可变性，组合满足 Send/Sync 约束。Rc/RefCell 非线程安全（编译器会拒绝跨线程）；&mut T 无法同时给多个线程。\n\n## 例题2 · Tokio\n\n关于 async Rust，下列说法正确的是？\n\n- A. async fn 被调用时立即开始执行函数体\n- B. async fn 返回一个惰性的 Future，只有被 executor 轮询（poll/await）时才推进执行\n- C. 标准库内置了默认的异步运行时\n- D. await 会阻塞整个 OS 线程直到完成\n\n**参考答案**　B\n\nRust 的 Future 是惰性的：调用 async fn 只是构造状态机，不执行任何代码，必须交给 Tokio/async-std 等运行时轮询。标准库只定义 Future trait 不含运行时；.await 挂起当前任务并让出线程，供 executor 调度其他任务，并不阻塞 OS 线程。",
+    "knowledgePoints": [
+      "rs-kp-0014",
+      "rs-kp-0015"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-rust-basic-q-10",
+      "mod-rust-basic-q-14"
+    ]
   }
 ]

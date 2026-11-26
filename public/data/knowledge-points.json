@@ -29,13 +29,21 @@
       "Rust"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-rust-basic-q-3",
+      "mod-rust-basic-q-11",
+      "mod-rust-basic-q-21"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "所有权",
     "summary": "内存管理",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-rust-basic-q-3",
+      "mod-rust-basic-q-11",
+      "mod-rust-basic-q-21"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 所有权\n\n内存管理",
@@ -71,13 +79,17 @@
       "Rust"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-rust-basic-q-7"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "生命周期",
     "summary": "引用有效期",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-rust-basic-q-7"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 生命周期\n\n引用有效期",
@@ -113,13 +125,19 @@
       "Rust"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-rust-basic-q-12",
+      "mod-rust-basic-q-16"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "枚举",
     "summary": "枚举类型",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-rust-basic-q-12",
+      "mod-rust-basic-q-16"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 枚举\n\n枚举类型",
@@ -134,13 +152,17 @@
       "Rust"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-rust-basic-q-12"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "match",
     "summary": "模式匹配",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-rust-basic-q-12"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# match\n\n模式匹配",
@@ -155,13 +177,17 @@
       "Rust"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-rust-basic-q-8"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "Result",
     "summary": "错误处理",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-rust-basic-q-8"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Result\n\n错误处理",
@@ -197,13 +223,17 @@
       "Rust"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-rust-basic-q-9"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "泛型",
     "summary": "通用类型",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-rust-basic-q-9"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 泛型\n\n通用类型",
@@ -239,13 +269,17 @@
       "Rust"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-rust-basic-q-22"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "迭代器",
     "summary": "遍历模式",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-rust-basic-q-22"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 迭代器\n\n遍历模式",
@@ -260,13 +294,19 @@
       "Rust"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-rust-basic-q-2",
+      "mod-rust-basic-q-20"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "Cargo",
     "summary": "包管理器",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-rust-basic-q-2",
+      "mod-rust-basic-q-20"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Cargo\n\n包管理器",
@@ -281,13 +321,19 @@
       "Rust"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-rust-basic-q-10",
+      "mod-rust-basic-q-24"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "并发",
     "summary": "多线程",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-rust-basic-q-10",
+      "mod-rust-basic-q-24"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 并发\n\n多线程",
@@ -302,13 +348,17 @@
       "Rust"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-rust-basic-q-14"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "异步",
     "summary": "async编程",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-rust-basic-q-14"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 异步\n\nasync编程",
@@ -333,7 +383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念16\n\nRust概念",
-    "slug": "rust概念16"
+    "slug": "rust概念16",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0017",
@@ -354,7 +405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念17\n\nRust概念",
-    "slug": "rust概念17"
+    "slug": "rust概念17",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0018",
@@ -375,7 +427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念18\n\nRust概念",
-    "slug": "rust概念18"
+    "slug": "rust概念18",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0019",
@@ -396,7 +449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念19\n\nRust概念",
-    "slug": "rust概念19"
+    "slug": "rust概念19",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0020",
@@ -417,7 +471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念20\n\nRust概念",
-    "slug": "rust概念20"
+    "slug": "rust概念20",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0021",
@@ -438,7 +493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念21\n\nRust概念",
-    "slug": "rust概念21"
+    "slug": "rust概念21",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0022",
@@ -459,7 +515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念22\n\nRust概念",
-    "slug": "rust概念22"
+    "slug": "rust概念22",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0023",
@@ -480,7 +537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念23\n\nRust概念",
-    "slug": "rust概念23"
+    "slug": "rust概念23",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0024",
@@ -501,7 +559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念24\n\nRust概念",
-    "slug": "rust概念24"
+    "slug": "rust概念24",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0025",
@@ -522,7 +581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念25\n\nRust概念",
-    "slug": "rust概念25"
+    "slug": "rust概念25",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0026",
@@ -543,7 +603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念26\n\nRust概念",
-    "slug": "rust概念26"
+    "slug": "rust概念26",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0027",
@@ -564,7 +625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念27\n\nRust概念",
-    "slug": "rust概念27"
+    "slug": "rust概念27",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0028",
@@ -585,7 +647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念28\n\nRust概念",
-    "slug": "rust概念28"
+    "slug": "rust概念28",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0029",
@@ -606,7 +669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念29\n\nRust概念",
-    "slug": "rust概念29"
+    "slug": "rust概念29",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0030",
@@ -627,7 +691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念30\n\nRust概念",
-    "slug": "rust概念30"
+    "slug": "rust概念30",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0031",
@@ -648,7 +713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念31\n\nRust概念",
-    "slug": "rust概念31"
+    "slug": "rust概念31",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0032",
@@ -669,7 +735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念32\n\nRust概念",
-    "slug": "rust概念32"
+    "slug": "rust概念32",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0033",
@@ -690,7 +757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念33\n\nRust概念",
-    "slug": "rust概念33"
+    "slug": "rust概念33",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0034",
@@ -711,7 +779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念34\n\nRust概念",
-    "slug": "rust概念34"
+    "slug": "rust概念34",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0035",
@@ -732,7 +801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念35\n\nRust概念",
-    "slug": "rust概念35"
+    "slug": "rust概念35",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0036",
@@ -753,7 +823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念36\n\nRust概念",
-    "slug": "rust概念36"
+    "slug": "rust概念36",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0037",
@@ -774,7 +845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念37\n\nRust概念",
-    "slug": "rust概念37"
+    "slug": "rust概念37",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0038",
@@ -795,7 +867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念38\n\nRust概念",
-    "slug": "rust概念38"
+    "slug": "rust概念38",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0039",
@@ -816,7 +889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念39\n\nRust概念",
-    "slug": "rust概念39"
+    "slug": "rust概念39",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0040",
@@ -837,7 +911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念40\n\nRust概念",
-    "slug": "rust概念40"
+    "slug": "rust概念40",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0041",
@@ -858,7 +933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念41\n\nRust概念",
-    "slug": "rust概念41"
+    "slug": "rust概念41",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0042",
@@ -879,7 +955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念42\n\nRust概念",
-    "slug": "rust概念42"
+    "slug": "rust概念42",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0043",
@@ -900,7 +977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念43\n\nRust概念",
-    "slug": "rust概念43"
+    "slug": "rust概念43",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0044",
@@ -921,7 +999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念44\n\nRust概念",
-    "slug": "rust概念44"
+    "slug": "rust概念44",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0045",
@@ -942,7 +1021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念45\n\nRust概念",
-    "slug": "rust概念45"
+    "slug": "rust概念45",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0046",
@@ -963,7 +1043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念46\n\nRust概念",
-    "slug": "rust概念46"
+    "slug": "rust概念46",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0047",
@@ -984,7 +1065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念47\n\nRust概念",
-    "slug": "rust概念47"
+    "slug": "rust概念47",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0048",
@@ -1005,7 +1087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念48\n\nRust概念",
-    "slug": "rust概念48"
+    "slug": "rust概念48",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0049",
@@ -1026,7 +1109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念49\n\nRust概念",
-    "slug": "rust概念49"
+    "slug": "rust概念49",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0050",
@@ -1047,7 +1131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念50\n\nRust概念",
-    "slug": "rust概念50"
+    "slug": "rust概念50",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0051",
@@ -1068,7 +1153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念51\n\nRust概念",
-    "slug": "rust概念51"
+    "slug": "rust概念51",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0052",
@@ -1089,7 +1175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念52\n\nRust概念",
-    "slug": "rust概念52"
+    "slug": "rust概念52",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0053",
@@ -1110,7 +1197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念53\n\nRust概念",
-    "slug": "rust概念53"
+    "slug": "rust概念53",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0054",
@@ -1131,7 +1219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念54\n\nRust概念",
-    "slug": "rust概念54"
+    "slug": "rust概念54",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0055",
@@ -1152,7 +1241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念55\n\nRust概念",
-    "slug": "rust概念55"
+    "slug": "rust概念55",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0056",
@@ -1173,7 +1263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念56\n\nRust概念",
-    "slug": "rust概念56"
+    "slug": "rust概念56",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0057",
@@ -1194,7 +1285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念57\n\nRust概念",
-    "slug": "rust概念57"
+    "slug": "rust概念57",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0058",
@@ -1215,7 +1307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念58\n\nRust概念",
-    "slug": "rust概念58"
+    "slug": "rust概念58",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0059",
@@ -1236,7 +1329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念59\n\nRust概念",
-    "slug": "rust概念59"
+    "slug": "rust概念59",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0060",
@@ -1257,7 +1351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念60\n\nRust概念",
-    "slug": "rust概念60"
+    "slug": "rust概念60",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0061",
@@ -1278,7 +1373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念61\n\nRust概念",
-    "slug": "rust概念61"
+    "slug": "rust概念61",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0062",
@@ -1299,7 +1395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念62\n\nRust概念",
-    "slug": "rust概念62"
+    "slug": "rust概念62",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0063",
@@ -1320,7 +1417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念63\n\nRust概念",
-    "slug": "rust概念63"
+    "slug": "rust概念63",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0064",
@@ -1341,7 +1439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念64\n\nRust概念",
-    "slug": "rust概念64"
+    "slug": "rust概念64",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0065",
@@ -1362,7 +1461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念65\n\nRust概念",
-    "slug": "rust概念65"
+    "slug": "rust概念65",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0066",
@@ -1383,7 +1483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念66\n\nRust概念",
-    "slug": "rust概念66"
+    "slug": "rust概念66",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0067",
@@ -1404,7 +1505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念67\n\nRust概念",
-    "slug": "rust概念67"
+    "slug": "rust概念67",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0068",
@@ -1425,7 +1527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念68\n\nRust概念",
-    "slug": "rust概念68"
+    "slug": "rust概念68",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0069",
@@ -1446,7 +1549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念69\n\nRust概念",
-    "slug": "rust概念69"
+    "slug": "rust概念69",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0070",
@@ -1467,7 +1571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念70\n\nRust概念",
-    "slug": "rust概念70"
+    "slug": "rust概念70",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0071",
@@ -1488,7 +1593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念71\n\nRust概念",
-    "slug": "rust概念71"
+    "slug": "rust概念71",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0072",
@@ -1509,7 +1615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念72\n\nRust概念",
-    "slug": "rust概念72"
+    "slug": "rust概念72",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0073",
@@ -1530,7 +1637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念73\n\nRust概念",
-    "slug": "rust概念73"
+    "slug": "rust概念73",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0074",
@@ -1551,7 +1659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念74\n\nRust概念",
-    "slug": "rust概念74"
+    "slug": "rust概念74",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0075",
@@ -1572,7 +1681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念75\n\nRust概念",
-    "slug": "rust概念75"
+    "slug": "rust概念75",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0076",
@@ -1593,7 +1703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念76\n\nRust概念",
-    "slug": "rust概念76"
+    "slug": "rust概念76",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0077",
@@ -1614,7 +1725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念77\n\nRust概念",
-    "slug": "rust概念77"
+    "slug": "rust概念77",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0078",
@@ -1635,7 +1747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念78\n\nRust概念",
-    "slug": "rust概念78"
+    "slug": "rust概念78",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0079",
@@ -1656,7 +1769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念79\n\nRust概念",
-    "slug": "rust概念79"
+    "slug": "rust概念79",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0080",
@@ -1677,7 +1791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念80\n\nRust概念",
-    "slug": "rust概念80"
+    "slug": "rust概念80",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0081",
@@ -1698,7 +1813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念81\n\nRust概念",
-    "slug": "rust概念81"
+    "slug": "rust概念81",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0082",
@@ -1719,7 +1835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念82\n\nRust概念",
-    "slug": "rust概念82"
+    "slug": "rust概念82",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0083",
@@ -1740,7 +1857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念83\n\nRust概念",
-    "slug": "rust概念83"
+    "slug": "rust概念83",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0084",
@@ -1761,7 +1879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念84\n\nRust概念",
-    "slug": "rust概念84"
+    "slug": "rust概念84",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0085",
@@ -1782,7 +1901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念85\n\nRust概念",
-    "slug": "rust概念85"
+    "slug": "rust概念85",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0086",
@@ -1803,7 +1923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念86\n\nRust概念",
-    "slug": "rust概念86"
+    "slug": "rust概念86",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0087",
@@ -1824,7 +1945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念87\n\nRust概念",
-    "slug": "rust概念87"
+    "slug": "rust概念87",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0088",
@@ -1845,7 +1967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念88\n\nRust概念",
-    "slug": "rust概念88"
+    "slug": "rust概念88",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0089",
@@ -1866,7 +1989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念89\n\nRust概念",
-    "slug": "rust概念89"
+    "slug": "rust概念89",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0090",
@@ -1887,7 +2011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念90\n\nRust概念",
-    "slug": "rust概念90"
+    "slug": "rust概念90",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0091",
@@ -1908,7 +2033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念91\n\nRust概念",
-    "slug": "rust概念91"
+    "slug": "rust概念91",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0092",
@@ -1929,7 +2055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念92\n\nRust概念",
-    "slug": "rust概念92"
+    "slug": "rust概念92",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0093",
@@ -1950,7 +2077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念93\n\nRust概念",
-    "slug": "rust概念93"
+    "slug": "rust概念93",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0094",
@@ -1971,7 +2099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念94\n\nRust概念",
-    "slug": "rust概念94"
+    "slug": "rust概念94",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0095",
@@ -1992,7 +2121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念95\n\nRust概念",
-    "slug": "rust概念95"
+    "slug": "rust概念95",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0096",
@@ -2013,7 +2143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念96\n\nRust概念",
-    "slug": "rust概念96"
+    "slug": "rust概念96",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0097",
@@ -2034,7 +2165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念97\n\nRust概念",
-    "slug": "rust概念97"
+    "slug": "rust概念97",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0098",
@@ -2055,7 +2187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念98\n\nRust概念",
-    "slug": "rust概念98"
+    "slug": "rust概念98",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0099",
@@ -2076,7 +2209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念99\n\nRust概念",
-    "slug": "rust概念99"
+    "slug": "rust概念99",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0100",
@@ -2097,7 +2231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念100\n\nRust概念",
-    "slug": "rust概念100"
+    "slug": "rust概念100",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0101",
@@ -2118,7 +2253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念101\n\nRust概念",
-    "slug": "rust概念101"
+    "slug": "rust概念101",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0102",
@@ -2139,7 +2275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念102\n\nRust概念",
-    "slug": "rust概念102"
+    "slug": "rust概念102",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0103",
@@ -2160,7 +2297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念103\n\nRust概念",
-    "slug": "rust概念103"
+    "slug": "rust概念103",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0104",
@@ -2181,7 +2319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念104\n\nRust概念",
-    "slug": "rust概念104"
+    "slug": "rust概念104",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0105",
@@ -2202,7 +2341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念105\n\nRust概念",
-    "slug": "rust概念105"
+    "slug": "rust概念105",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0106",
@@ -2223,7 +2363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念106\n\nRust概念",
-    "slug": "rust概念106"
+    "slug": "rust概念106",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0107",
@@ -2244,7 +2385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念107\n\nRust概念",
-    "slug": "rust概念107"
+    "slug": "rust概念107",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0108",
@@ -2265,7 +2407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念108\n\nRust概念",
-    "slug": "rust概念108"
+    "slug": "rust概念108",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0109",
@@ -2286,7 +2429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念109\n\nRust概念",
-    "slug": "rust概念109"
+    "slug": "rust概念109",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0110",
@@ -2307,7 +2451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念110\n\nRust概念",
-    "slug": "rust概念110"
+    "slug": "rust概念110",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0111",
@@ -2328,7 +2473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念111\n\nRust概念",
-    "slug": "rust概念111"
+    "slug": "rust概念111",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0112",
@@ -2349,7 +2495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念112\n\nRust概念",
-    "slug": "rust概念112"
+    "slug": "rust概念112",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0113",
@@ -2370,7 +2517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念113\n\nRust概念",
-    "slug": "rust概念113"
+    "slug": "rust概念113",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0114",
@@ -2391,7 +2539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念114\n\nRust概念",
-    "slug": "rust概念114"
+    "slug": "rust概念114",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0115",
@@ -2412,7 +2561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念115\n\nRust概念",
-    "slug": "rust概念115"
+    "slug": "rust概念115",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0116",
@@ -2433,7 +2583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念116\n\nRust概念",
-    "slug": "rust概念116"
+    "slug": "rust概念116",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0117",
@@ -2454,7 +2605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念117\n\nRust概念",
-    "slug": "rust概念117"
+    "slug": "rust概念117",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0118",
@@ -2475,7 +2627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念118\n\nRust概念",
-    "slug": "rust概念118"
+    "slug": "rust概念118",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0119",
@@ -2496,7 +2649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念119\n\nRust概念",
-    "slug": "rust概念119"
+    "slug": "rust概念119",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0120",
@@ -2517,7 +2671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念120\n\nRust概念",
-    "slug": "rust概念120"
+    "slug": "rust概念120",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0121",
@@ -2538,7 +2693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念121\n\nRust概念",
-    "slug": "rust概念121"
+    "slug": "rust概念121",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0122",
@@ -2559,7 +2715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念122\n\nRust概念",
-    "slug": "rust概念122"
+    "slug": "rust概念122",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0123",
@@ -2580,7 +2737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念123\n\nRust概念",
-    "slug": "rust概念123"
+    "slug": "rust概念123",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0124",
@@ -2601,7 +2759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念124\n\nRust概念",
-    "slug": "rust概念124"
+    "slug": "rust概念124",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0125",
@@ -2622,7 +2781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念125\n\nRust概念",
-    "slug": "rust概念125"
+    "slug": "rust概念125",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0126",
@@ -2643,7 +2803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念126\n\nRust概念",
-    "slug": "rust概念126"
+    "slug": "rust概念126",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0127",
@@ -2664,7 +2825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念127\n\nRust概念",
-    "slug": "rust概念127"
+    "slug": "rust概念127",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0128",
@@ -2685,7 +2847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念128\n\nRust概念",
-    "slug": "rust概念128"
+    "slug": "rust概念128",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0129",
@@ -2706,7 +2869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念129\n\nRust概念",
-    "slug": "rust概念129"
+    "slug": "rust概念129",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0130",
@@ -2727,7 +2891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念130\n\nRust概念",
-    "slug": "rust概念130"
+    "slug": "rust概念130",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0131",
@@ -2748,7 +2913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念131\n\nRust概念",
-    "slug": "rust概念131"
+    "slug": "rust概念131",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0132",
@@ -2769,7 +2935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念132\n\nRust概念",
-    "slug": "rust概念132"
+    "slug": "rust概念132",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0133",
@@ -2790,7 +2957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念133\n\nRust概念",
-    "slug": "rust概念133"
+    "slug": "rust概念133",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0134",
@@ -2811,7 +2979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念134\n\nRust概念",
-    "slug": "rust概念134"
+    "slug": "rust概念134",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0135",
@@ -2832,7 +3001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念135\n\nRust概念",
-    "slug": "rust概念135"
+    "slug": "rust概念135",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0136",
@@ -2853,7 +3023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念136\n\nRust概念",
-    "slug": "rust概念136"
+    "slug": "rust概念136",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0137",
@@ -2874,7 +3045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念137\n\nRust概念",
-    "slug": "rust概念137"
+    "slug": "rust概念137",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0138",
@@ -2895,7 +3067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念138\n\nRust概念",
-    "slug": "rust概念138"
+    "slug": "rust概念138",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0139",
@@ -2916,7 +3089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念139\n\nRust概念",
-    "slug": "rust概念139"
+    "slug": "rust概念139",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0140",
@@ -2937,7 +3111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念140\n\nRust概念",
-    "slug": "rust概念140"
+    "slug": "rust概念140",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0141",
@@ -2958,7 +3133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念141\n\nRust概念",
-    "slug": "rust概念141"
+    "slug": "rust概念141",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0142",
@@ -2979,7 +3155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念142\n\nRust概念",
-    "slug": "rust概念142"
+    "slug": "rust概念142",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0143",
@@ -3000,7 +3177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念143\n\nRust概念",
-    "slug": "rust概念143"
+    "slug": "rust概念143",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0144",
@@ -3021,7 +3199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念144\n\nRust概念",
-    "slug": "rust概念144"
+    "slug": "rust概念144",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0145",
@@ -3042,7 +3221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念145\n\nRust概念",
-    "slug": "rust概念145"
+    "slug": "rust概念145",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0146",
@@ -3063,7 +3243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念146\n\nRust概念",
-    "slug": "rust概念146"
+    "slug": "rust概念146",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0147",
@@ -3084,7 +3265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念147\n\nRust概念",
-    "slug": "rust概念147"
+    "slug": "rust概念147",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0148",
@@ -3105,7 +3287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念148\n\nRust概念",
-    "slug": "rust概念148"
+    "slug": "rust概念148",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0149",
@@ -3126,7 +3309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念149\n\nRust概念",
-    "slug": "rust概念149"
+    "slug": "rust概念149",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0150",
@@ -3147,7 +3331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念150\n\nRust概念",
-    "slug": "rust概念150"
+    "slug": "rust概念150",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0151",
@@ -3168,7 +3353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念151\n\nRust概念",
-    "slug": "rust概念151"
+    "slug": "rust概念151",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0152",
@@ -3189,7 +3375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念152\n\nRust概念",
-    "slug": "rust概念152"
+    "slug": "rust概念152",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0153",
@@ -3210,7 +3397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念153\n\nRust概念",
-    "slug": "rust概念153"
+    "slug": "rust概念153",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0154",
@@ -3231,7 +3419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念154\n\nRust概念",
-    "slug": "rust概念154"
+    "slug": "rust概念154",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0155",
@@ -3252,7 +3441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念155\n\nRust概念",
-    "slug": "rust概念155"
+    "slug": "rust概念155",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0156",
@@ -3273,7 +3463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念156\n\nRust概念",
-    "slug": "rust概念156"
+    "slug": "rust概念156",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0157",
@@ -3294,7 +3485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念157\n\nRust概念",
-    "slug": "rust概念157"
+    "slug": "rust概念157",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0158",
@@ -3315,7 +3507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念158\n\nRust概念",
-    "slug": "rust概念158"
+    "slug": "rust概念158",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0159",
@@ -3336,7 +3529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念159\n\nRust概念",
-    "slug": "rust概念159"
+    "slug": "rust概念159",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0160",
@@ -3357,7 +3551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念160\n\nRust概念",
-    "slug": "rust概念160"
+    "slug": "rust概念160",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0161",
@@ -3378,7 +3573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念161\n\nRust概念",
-    "slug": "rust概念161"
+    "slug": "rust概念161",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0162",
@@ -3399,7 +3595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念162\n\nRust概念",
-    "slug": "rust概念162"
+    "slug": "rust概念162",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0163",
@@ -3420,7 +3617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念163\n\nRust概念",
-    "slug": "rust概念163"
+    "slug": "rust概念163",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0164",
@@ -3441,7 +3639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念164\n\nRust概念",
-    "slug": "rust概念164"
+    "slug": "rust概念164",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0165",
@@ -3462,7 +3661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念165\n\nRust概念",
-    "slug": "rust概念165"
+    "slug": "rust概念165",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0166",
@@ -3483,7 +3683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念166\n\nRust概念",
-    "slug": "rust概念166"
+    "slug": "rust概念166",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0167",
@@ -3504,7 +3705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念167\n\nRust概念",
-    "slug": "rust概念167"
+    "slug": "rust概念167",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0168",
@@ -3525,7 +3727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念168\n\nRust概念",
-    "slug": "rust概念168"
+    "slug": "rust概念168",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0169",
@@ -3546,7 +3749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念169\n\nRust概念",
-    "slug": "rust概念169"
+    "slug": "rust概念169",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0170",
@@ -3567,7 +3771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念170\n\nRust概念",
-    "slug": "rust概念170"
+    "slug": "rust概念170",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0171",
@@ -3588,7 +3793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念171\n\nRust概念",
-    "slug": "rust概念171"
+    "slug": "rust概念171",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0172",
@@ -3609,7 +3815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念172\n\nRust概念",
-    "slug": "rust概念172"
+    "slug": "rust概念172",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0173",
@@ -3630,7 +3837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念173\n\nRust概念",
-    "slug": "rust概念173"
+    "slug": "rust概念173",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0174",
@@ -3651,7 +3859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念174\n\nRust概念",
-    "slug": "rust概念174"
+    "slug": "rust概念174",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0175",
@@ -3672,7 +3881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念175\n\nRust概念",
-    "slug": "rust概念175"
+    "slug": "rust概念175",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0176",
@@ -3693,7 +3903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念176\n\nRust概念",
-    "slug": "rust概念176"
+    "slug": "rust概念176",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0177",
@@ -3714,7 +3925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念177\n\nRust概念",
-    "slug": "rust概念177"
+    "slug": "rust概念177",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0178",
@@ -3735,7 +3947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念178\n\nRust概念",
-    "slug": "rust概念178"
+    "slug": "rust概念178",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0179",
@@ -3756,7 +3969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念179\n\nRust概念",
-    "slug": "rust概念179"
+    "slug": "rust概念179",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0180",
@@ -3777,7 +3991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念180\n\nRust概念",
-    "slug": "rust概念180"
+    "slug": "rust概念180",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0181",
@@ -3798,7 +4013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念181\n\nRust概念",
-    "slug": "rust概念181"
+    "slug": "rust概念181",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0182",
@@ -3819,7 +4035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念182\n\nRust概念",
-    "slug": "rust概念182"
+    "slug": "rust概念182",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0183",
@@ -3840,7 +4057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念183\n\nRust概念",
-    "slug": "rust概念183"
+    "slug": "rust概念183",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0184",
@@ -3861,7 +4079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念184\n\nRust概念",
-    "slug": "rust概念184"
+    "slug": "rust概念184",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0185",
@@ -3882,7 +4101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念185\n\nRust概念",
-    "slug": "rust概念185"
+    "slug": "rust概念185",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0186",
@@ -3903,7 +4123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念186\n\nRust概念",
-    "slug": "rust概念186"
+    "slug": "rust概念186",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0187",
@@ -3924,7 +4145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念187\n\nRust概念",
-    "slug": "rust概念187"
+    "slug": "rust概念187",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0188",
@@ -3945,7 +4167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念188\n\nRust概念",
-    "slug": "rust概念188"
+    "slug": "rust概念188",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0189",
@@ -3966,7 +4189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念189\n\nRust概念",
-    "slug": "rust概念189"
+    "slug": "rust概念189",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0190",
@@ -3987,7 +4211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念190\n\nRust概念",
-    "slug": "rust概念190"
+    "slug": "rust概念190",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0191",
@@ -4008,7 +4233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念191\n\nRust概念",
-    "slug": "rust概念191"
+    "slug": "rust概念191",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0192",
@@ -4029,7 +4255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念192\n\nRust概念",
-    "slug": "rust概念192"
+    "slug": "rust概念192",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0193",
@@ -4050,7 +4277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念193\n\nRust概念",
-    "slug": "rust概念193"
+    "slug": "rust概念193",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0194",
@@ -4071,7 +4299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念194\n\nRust概念",
-    "slug": "rust概念194"
+    "slug": "rust概念194",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0195",
@@ -4092,7 +4321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念195\n\nRust概念",
-    "slug": "rust概念195"
+    "slug": "rust概念195",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0196",
@@ -4113,7 +4343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念196\n\nRust概念",
-    "slug": "rust概念196"
+    "slug": "rust概念196",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0197",
@@ -4134,7 +4365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念197\n\nRust概念",
-    "slug": "rust概念197"
+    "slug": "rust概念197",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0198",
@@ -4155,7 +4387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念198\n\nRust概念",
-    "slug": "rust概念198"
+    "slug": "rust概念198",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0199",
@@ -4176,7 +4409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念199\n\nRust概念",
-    "slug": "rust概念199"
+    "slug": "rust概念199",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0200",
@@ -4197,7 +4431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念200\n\nRust概念",
-    "slug": "rust概念200"
+    "slug": "rust概念200",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0201",
@@ -4218,7 +4453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念201\n\nRust概念",
-    "slug": "rust概念201"
+    "slug": "rust概念201",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0202",
@@ -4239,7 +4475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念202\n\nRust概念",
-    "slug": "rust概念202"
+    "slug": "rust概念202",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0203",
@@ -4260,7 +4497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念203\n\nRust概念",
-    "slug": "rust概念203"
+    "slug": "rust概念203",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0204",
@@ -4281,7 +4519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念204\n\nRust概念",
-    "slug": "rust概念204"
+    "slug": "rust概念204",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0205",
@@ -4302,7 +4541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念205\n\nRust概念",
-    "slug": "rust概念205"
+    "slug": "rust概念205",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0206",
@@ -4323,7 +4563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念206\n\nRust概念",
-    "slug": "rust概念206"
+    "slug": "rust概念206",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0207",
@@ -4344,7 +4585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念207\n\nRust概念",
-    "slug": "rust概念207"
+    "slug": "rust概念207",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0208",
@@ -4365,7 +4607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念208\n\nRust概念",
-    "slug": "rust概念208"
+    "slug": "rust概念208",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0209",
@@ -4386,7 +4629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念209\n\nRust概念",
-    "slug": "rust概念209"
+    "slug": "rust概念209",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0210",
@@ -4407,7 +4651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念210\n\nRust概念",
-    "slug": "rust概念210"
+    "slug": "rust概念210",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0211",
@@ -4428,7 +4673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念211\n\nRust概念",
-    "slug": "rust概念211"
+    "slug": "rust概念211",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0212",
@@ -4449,7 +4695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念212\n\nRust概念",
-    "slug": "rust概念212"
+    "slug": "rust概念212",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0213",
@@ -4470,7 +4717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念213\n\nRust概念",
-    "slug": "rust概念213"
+    "slug": "rust概念213",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0214",
@@ -4491,7 +4739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念214\n\nRust概念",
-    "slug": "rust概念214"
+    "slug": "rust概念214",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0215",
@@ -4512,7 +4761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念215\n\nRust概念",
-    "slug": "rust概念215"
+    "slug": "rust概念215",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0216",
@@ -4533,7 +4783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念216\n\nRust概念",
-    "slug": "rust概念216"
+    "slug": "rust概念216",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0217",
@@ -4554,7 +4805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念217\n\nRust概念",
-    "slug": "rust概念217"
+    "slug": "rust概念217",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0218",
@@ -4575,7 +4827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念218\n\nRust概念",
-    "slug": "rust概念218"
+    "slug": "rust概念218",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0219",
@@ -4596,7 +4849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念219\n\nRust概念",
-    "slug": "rust概念219"
+    "slug": "rust概念219",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0220",
@@ -4617,7 +4871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念220\n\nRust概念",
-    "slug": "rust概念220"
+    "slug": "rust概念220",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0221",
@@ -4638,7 +4893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念221\n\nRust概念",
-    "slug": "rust概念221"
+    "slug": "rust概念221",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0222",
@@ -4659,7 +4915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念222\n\nRust概念",
-    "slug": "rust概念222"
+    "slug": "rust概念222",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0223",
@@ -4680,7 +4937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念223\n\nRust概念",
-    "slug": "rust概念223"
+    "slug": "rust概念223",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0224",
@@ -4701,7 +4959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念224\n\nRust概念",
-    "slug": "rust概念224"
+    "slug": "rust概念224",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0225",
@@ -4722,7 +4981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念225\n\nRust概念",
-    "slug": "rust概念225"
+    "slug": "rust概念225",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0226",
@@ -4743,7 +5003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念226\n\nRust概念",
-    "slug": "rust概念226"
+    "slug": "rust概念226",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0227",
@@ -4764,7 +5025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念227\n\nRust概念",
-    "slug": "rust概念227"
+    "slug": "rust概念227",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0228",
@@ -4785,7 +5047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念228\n\nRust概念",
-    "slug": "rust概念228"
+    "slug": "rust概念228",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0229",
@@ -4806,7 +5069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念229\n\nRust概念",
-    "slug": "rust概念229"
+    "slug": "rust概念229",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0230",
@@ -4827,7 +5091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念230\n\nRust概念",
-    "slug": "rust概念230"
+    "slug": "rust概念230",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0231",
@@ -4848,7 +5113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念231\n\nRust概念",
-    "slug": "rust概念231"
+    "slug": "rust概念231",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0232",
@@ -4869,7 +5135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念232\n\nRust概念",
-    "slug": "rust概念232"
+    "slug": "rust概念232",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0233",
@@ -4890,7 +5157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念233\n\nRust概念",
-    "slug": "rust概念233"
+    "slug": "rust概念233",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0234",
@@ -4911,7 +5179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念234\n\nRust概念",
-    "slug": "rust概念234"
+    "slug": "rust概念234",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0235",
@@ -4932,7 +5201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念235\n\nRust概念",
-    "slug": "rust概念235"
+    "slug": "rust概念235",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0236",
@@ -4953,7 +5223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念236\n\nRust概念",
-    "slug": "rust概念236"
+    "slug": "rust概念236",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0237",
@@ -4974,7 +5245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念237\n\nRust概念",
-    "slug": "rust概念237"
+    "slug": "rust概念237",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0238",
@@ -4995,7 +5267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念238\n\nRust概念",
-    "slug": "rust概念238"
+    "slug": "rust概念238",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0239",
@@ -5016,7 +5289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念239\n\nRust概念",
-    "slug": "rust概念239"
+    "slug": "rust概念239",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0240",
@@ -5037,7 +5311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念240\n\nRust概念",
-    "slug": "rust概念240"
+    "slug": "rust概念240",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0241",
@@ -5058,7 +5333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念241\n\nRust概念",
-    "slug": "rust概念241"
+    "slug": "rust概念241",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0242",
@@ -5079,7 +5355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念242\n\nRust概念",
-    "slug": "rust概念242"
+    "slug": "rust概念242",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0243",
@@ -5100,7 +5377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念243\n\nRust概念",
-    "slug": "rust概念243"
+    "slug": "rust概念243",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0244",
@@ -5121,7 +5399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念244\n\nRust概念",
-    "slug": "rust概念244"
+    "slug": "rust概念244",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0245",
@@ -5142,7 +5421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念245\n\nRust概念",
-    "slug": "rust概念245"
+    "slug": "rust概念245",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0246",
@@ -5163,7 +5443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念246\n\nRust概念",
-    "slug": "rust概念246"
+    "slug": "rust概念246",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0247",
@@ -5184,7 +5465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念247\n\nRust概念",
-    "slug": "rust概念247"
+    "slug": "rust概念247",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0248",
@@ -5205,7 +5487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念248\n\nRust概念",
-    "slug": "rust概念248"
+    "slug": "rust概念248",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0249",
@@ -5226,7 +5509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念249\n\nRust概念",
-    "slug": "rust概念249"
+    "slug": "rust概念249",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0250",
@@ -5247,7 +5531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念250\n\nRust概念",
-    "slug": "rust概念250"
+    "slug": "rust概念250",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0251",
@@ -5268,7 +5553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念251\n\nRust概念",
-    "slug": "rust概念251"
+    "slug": "rust概念251",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0252",
@@ -5289,7 +5575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念252\n\nRust概念",
-    "slug": "rust概念252"
+    "slug": "rust概念252",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0253",
@@ -5310,7 +5597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念253\n\nRust概念",
-    "slug": "rust概念253"
+    "slug": "rust概念253",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0254",
@@ -5331,7 +5619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念254\n\nRust概念",
-    "slug": "rust概念254"
+    "slug": "rust概念254",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0255",
@@ -5352,7 +5641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念255\n\nRust概念",
-    "slug": "rust概念255"
+    "slug": "rust概念255",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0256",
@@ -5373,7 +5663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念256\n\nRust概念",
-    "slug": "rust概念256"
+    "slug": "rust概念256",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0257",
@@ -5394,7 +5685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念257\n\nRust概念",
-    "slug": "rust概念257"
+    "slug": "rust概念257",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0258",
@@ -5415,7 +5707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念258\n\nRust概念",
-    "slug": "rust概念258"
+    "slug": "rust概念258",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0259",
@@ -5436,7 +5729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念259\n\nRust概念",
-    "slug": "rust概念259"
+    "slug": "rust概念259",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0260",
@@ -5457,7 +5751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念260\n\nRust概念",
-    "slug": "rust概念260"
+    "slug": "rust概念260",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0261",
@@ -5478,7 +5773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念261\n\nRust概念",
-    "slug": "rust概念261"
+    "slug": "rust概念261",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0262",
@@ -5499,7 +5795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念262\n\nRust概念",
-    "slug": "rust概念262"
+    "slug": "rust概念262",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0263",
@@ -5520,7 +5817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念263\n\nRust概念",
-    "slug": "rust概念263"
+    "slug": "rust概念263",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0264",
@@ -5541,7 +5839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念264\n\nRust概念",
-    "slug": "rust概念264"
+    "slug": "rust概念264",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0265",
@@ -5562,7 +5861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念265\n\nRust概念",
-    "slug": "rust概念265"
+    "slug": "rust概念265",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0266",
@@ -5583,7 +5883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念266\n\nRust概念",
-    "slug": "rust概念266"
+    "slug": "rust概念266",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0267",
@@ -5604,7 +5905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念267\n\nRust概念",
-    "slug": "rust概念267"
+    "slug": "rust概念267",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0268",
@@ -5625,7 +5927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念268\n\nRust概念",
-    "slug": "rust概念268"
+    "slug": "rust概念268",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0269",
@@ -5646,7 +5949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念269\n\nRust概念",
-    "slug": "rust概念269"
+    "slug": "rust概念269",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0270",
@@ -5667,7 +5971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念270\n\nRust概念",
-    "slug": "rust概念270"
+    "slug": "rust概念270",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0271",
@@ -5688,7 +5993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念271\n\nRust概念",
-    "slug": "rust概念271"
+    "slug": "rust概念271",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0272",
@@ -5709,7 +6015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念272\n\nRust概念",
-    "slug": "rust概念272"
+    "slug": "rust概念272",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0273",
@@ -5730,7 +6037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念273\n\nRust概念",
-    "slug": "rust概念273"
+    "slug": "rust概念273",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0274",
@@ -5751,7 +6059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念274\n\nRust概念",
-    "slug": "rust概念274"
+    "slug": "rust概念274",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0275",
@@ -5772,7 +6081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念275\n\nRust概念",
-    "slug": "rust概念275"
+    "slug": "rust概念275",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0276",
@@ -5793,7 +6103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念276\n\nRust概念",
-    "slug": "rust概念276"
+    "slug": "rust概念276",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0277",
@@ -5814,7 +6125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念277\n\nRust概念",
-    "slug": "rust概念277"
+    "slug": "rust概念277",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0278",
@@ -5835,7 +6147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念278\n\nRust概念",
-    "slug": "rust概念278"
+    "slug": "rust概念278",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0279",
@@ -5856,7 +6169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念279\n\nRust概念",
-    "slug": "rust概念279"
+    "slug": "rust概念279",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0280",
@@ -5877,7 +6191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念280\n\nRust概念",
-    "slug": "rust概念280"
+    "slug": "rust概念280",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0281",
@@ -5898,7 +6213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念281\n\nRust概念",
-    "slug": "rust概念281"
+    "slug": "rust概念281",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0282",
@@ -5919,7 +6235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念282\n\nRust概念",
-    "slug": "rust概念282"
+    "slug": "rust概念282",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0283",
@@ -5940,7 +6257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念283\n\nRust概念",
-    "slug": "rust概念283"
+    "slug": "rust概念283",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0284",
@@ -5961,7 +6279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念284\n\nRust概念",
-    "slug": "rust概念284"
+    "slug": "rust概念284",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0285",
@@ -5982,7 +6301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念285\n\nRust概念",
-    "slug": "rust概念285"
+    "slug": "rust概念285",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0286",
@@ -6003,7 +6323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念286\n\nRust概念",
-    "slug": "rust概念286"
+    "slug": "rust概念286",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0287",
@@ -6024,7 +6345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念287\n\nRust概念",
-    "slug": "rust概念287"
+    "slug": "rust概念287",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0288",
@@ -6045,7 +6367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念288\n\nRust概念",
-    "slug": "rust概念288"
+    "slug": "rust概念288",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0289",
@@ -6066,7 +6389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念289\n\nRust概念",
-    "slug": "rust概念289"
+    "slug": "rust概念289",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0290",
@@ -6087,7 +6411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念290\n\nRust概念",
-    "slug": "rust概念290"
+    "slug": "rust概念290",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0291",
@@ -6108,7 +6433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念291\n\nRust概念",
-    "slug": "rust概念291"
+    "slug": "rust概念291",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0292",
@@ -6129,7 +6455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念292\n\nRust概念",
-    "slug": "rust概念292"
+    "slug": "rust概念292",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0293",
@@ -6150,7 +6477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念293\n\nRust概念",
-    "slug": "rust概念293"
+    "slug": "rust概念293",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0294",
@@ -6171,7 +6499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念294\n\nRust概念",
-    "slug": "rust概念294"
+    "slug": "rust概念294",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0295",
@@ -6192,7 +6521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念295\n\nRust概念",
-    "slug": "rust概念295"
+    "slug": "rust概念295",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0296",
@@ -6213,7 +6543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念296\n\nRust概念",
-    "slug": "rust概念296"
+    "slug": "rust概念296",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0297",
@@ -6234,7 +6565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念297\n\nRust概念",
-    "slug": "rust概念297"
+    "slug": "rust概念297",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0298",
@@ -6255,7 +6587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念298\n\nRust概念",
-    "slug": "rust概念298"
+    "slug": "rust概念298",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0299",
@@ -6276,7 +6609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念299\n\nRust概念",
-    "slug": "rust概念299"
+    "slug": "rust概念299",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0300",
@@ -6297,7 +6631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念300\n\nRust概念",
-    "slug": "rust概念300"
+    "slug": "rust概念300",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0301",
@@ -6318,7 +6653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念301\n\nRust概念",
-    "slug": "rust概念301"
+    "slug": "rust概念301",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0302",
@@ -6339,7 +6675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念302\n\nRust概念",
-    "slug": "rust概念302"
+    "slug": "rust概念302",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0303",
@@ -6360,7 +6697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念303\n\nRust概念",
-    "slug": "rust概念303"
+    "slug": "rust概念303",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0304",
@@ -6381,7 +6719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念304\n\nRust概念",
-    "slug": "rust概念304"
+    "slug": "rust概念304",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0305",
@@ -6402,7 +6741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念305\n\nRust概念",
-    "slug": "rust概念305"
+    "slug": "rust概念305",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0306",
@@ -6423,7 +6763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念306\n\nRust概念",
-    "slug": "rust概念306"
+    "slug": "rust概念306",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0307",
@@ -6444,7 +6785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念307\n\nRust概念",
-    "slug": "rust概念307"
+    "slug": "rust概念307",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0308",
@@ -6465,7 +6807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念308\n\nRust概念",
-    "slug": "rust概念308"
+    "slug": "rust概念308",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0309",
@@ -6486,7 +6829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念309\n\nRust概念",
-    "slug": "rust概念309"
+    "slug": "rust概念309",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0310",
@@ -6507,7 +6851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念310\n\nRust概念",
-    "slug": "rust概念310"
+    "slug": "rust概念310",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0311",
@@ -6528,7 +6873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念311\n\nRust概念",
-    "slug": "rust概念311"
+    "slug": "rust概念311",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0312",
@@ -6549,7 +6895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念312\n\nRust概念",
-    "slug": "rust概念312"
+    "slug": "rust概念312",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0313",
@@ -6570,7 +6917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念313\n\nRust概念",
-    "slug": "rust概念313"
+    "slug": "rust概念313",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0314",
@@ -6591,7 +6939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念314\n\nRust概念",
-    "slug": "rust概念314"
+    "slug": "rust概念314",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0315",
@@ -6612,7 +6961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念315\n\nRust概念",
-    "slug": "rust概念315"
+    "slug": "rust概念315",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0316",
@@ -6633,7 +6983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念316\n\nRust概念",
-    "slug": "rust概念316"
+    "slug": "rust概念316",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0317",
@@ -6654,7 +7005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念317\n\nRust概念",
-    "slug": "rust概念317"
+    "slug": "rust概念317",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0318",
@@ -6675,7 +7027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念318\n\nRust概念",
-    "slug": "rust概念318"
+    "slug": "rust概念318",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0319",
@@ -6696,7 +7049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念319\n\nRust概念",
-    "slug": "rust概念319"
+    "slug": "rust概念319",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0320",
@@ -6717,7 +7071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念320\n\nRust概念",
-    "slug": "rust概念320"
+    "slug": "rust概念320",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0321",
@@ -6738,7 +7093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念321\n\nRust概念",
-    "slug": "rust概念321"
+    "slug": "rust概念321",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0322",
@@ -6759,7 +7115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念322\n\nRust概念",
-    "slug": "rust概念322"
+    "slug": "rust概念322",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0323",
@@ -6780,7 +7137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念323\n\nRust概念",
-    "slug": "rust概念323"
+    "slug": "rust概念323",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0324",
@@ -6801,7 +7159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念324\n\nRust概念",
-    "slug": "rust概念324"
+    "slug": "rust概念324",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0325",
@@ -6822,7 +7181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念325\n\nRust概念",
-    "slug": "rust概念325"
+    "slug": "rust概念325",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0326",
@@ -6843,7 +7203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念326\n\nRust概念",
-    "slug": "rust概念326"
+    "slug": "rust概念326",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0327",
@@ -6864,7 +7225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念327\n\nRust概念",
-    "slug": "rust概念327"
+    "slug": "rust概念327",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0328",
@@ -6885,7 +7247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念328\n\nRust概念",
-    "slug": "rust概念328"
+    "slug": "rust概念328",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0329",
@@ -6906,7 +7269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念329\n\nRust概念",
-    "slug": "rust概念329"
+    "slug": "rust概念329",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0330",
@@ -6927,7 +7291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念330\n\nRust概念",
-    "slug": "rust概念330"
+    "slug": "rust概念330",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0331",
@@ -6948,7 +7313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念331\n\nRust概念",
-    "slug": "rust概念331"
+    "slug": "rust概念331",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0332",
@@ -6969,7 +7335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念332\n\nRust概念",
-    "slug": "rust概念332"
+    "slug": "rust概念332",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0333",
@@ -6990,7 +7357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念333\n\nRust概念",
-    "slug": "rust概念333"
+    "slug": "rust概念333",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0334",
@@ -7011,7 +7379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念334\n\nRust概念",
-    "slug": "rust概念334"
+    "slug": "rust概念334",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0335",
@@ -7032,7 +7401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念335\n\nRust概念",
-    "slug": "rust概念335"
+    "slug": "rust概念335",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0336",
@@ -7053,7 +7423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念336\n\nRust概念",
-    "slug": "rust概念336"
+    "slug": "rust概念336",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0337",
@@ -7074,7 +7445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念337\n\nRust概念",
-    "slug": "rust概念337"
+    "slug": "rust概念337",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0338",
@@ -7095,7 +7467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念338\n\nRust概念",
-    "slug": "rust概念338"
+    "slug": "rust概念338",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0339",
@@ -7116,7 +7489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念339\n\nRust概念",
-    "slug": "rust概念339"
+    "slug": "rust概念339",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0340",
@@ -7137,7 +7511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念340\n\nRust概念",
-    "slug": "rust概念340"
+    "slug": "rust概念340",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0341",
@@ -7158,7 +7533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念341\n\nRust概念",
-    "slug": "rust概念341"
+    "slug": "rust概念341",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0342",
@@ -7179,7 +7555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念342\n\nRust概念",
-    "slug": "rust概念342"
+    "slug": "rust概念342",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0343",
@@ -7200,7 +7577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念343\n\nRust概念",
-    "slug": "rust概念343"
+    "slug": "rust概念343",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0344",
@@ -7221,7 +7599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念344\n\nRust概念",
-    "slug": "rust概念344"
+    "slug": "rust概念344",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0345",
@@ -7242,7 +7621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念345\n\nRust概念",
-    "slug": "rust概念345"
+    "slug": "rust概念345",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0346",
@@ -7263,7 +7643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念346\n\nRust概念",
-    "slug": "rust概念346"
+    "slug": "rust概念346",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0347",
@@ -7284,7 +7665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念347\n\nRust概念",
-    "slug": "rust概念347"
+    "slug": "rust概念347",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0348",
@@ -7305,7 +7687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念348\n\nRust概念",
-    "slug": "rust概念348"
+    "slug": "rust概念348",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0349",
@@ -7326,7 +7709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念349\n\nRust概念",
-    "slug": "rust概念349"
+    "slug": "rust概念349",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0350",
@@ -7347,7 +7731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念350\n\nRust概念",
-    "slug": "rust概念350"
+    "slug": "rust概念350",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0351",
@@ -7368,7 +7753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念351\n\nRust概念",
-    "slug": "rust概念351"
+    "slug": "rust概念351",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0352",
@@ -7389,7 +7775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念352\n\nRust概念",
-    "slug": "rust概念352"
+    "slug": "rust概念352",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0353",
@@ -7410,7 +7797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念353\n\nRust概念",
-    "slug": "rust概念353"
+    "slug": "rust概念353",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0354",
@@ -7431,7 +7819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念354\n\nRust概念",
-    "slug": "rust概念354"
+    "slug": "rust概念354",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0355",
@@ -7452,7 +7841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念355\n\nRust概念",
-    "slug": "rust概念355"
+    "slug": "rust概念355",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0356",
@@ -7473,7 +7863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念356\n\nRust概念",
-    "slug": "rust概念356"
+    "slug": "rust概念356",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0357",
@@ -7494,7 +7885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念357\n\nRust概念",
-    "slug": "rust概念357"
+    "slug": "rust概念357",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0358",
@@ -7515,7 +7907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念358\n\nRust概念",
-    "slug": "rust概念358"
+    "slug": "rust概念358",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0359",
@@ -7536,7 +7929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念359\n\nRust概念",
-    "slug": "rust概念359"
+    "slug": "rust概念359",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0360",
@@ -7557,7 +7951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念360\n\nRust概念",
-    "slug": "rust概念360"
+    "slug": "rust概念360",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0361",
@@ -7578,7 +7973,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念361\n\nRust概念",
-    "slug": "rust概念361"
+    "slug": "rust概念361",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0362",
@@ -7599,7 +7995,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念362\n\nRust概念",
-    "slug": "rust概念362"
+    "slug": "rust概念362",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0363",
@@ -7620,7 +8017,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念363\n\nRust概念",
-    "slug": "rust概念363"
+    "slug": "rust概念363",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0364",
@@ -7641,7 +8039,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念364\n\nRust概念",
-    "slug": "rust概念364"
+    "slug": "rust概念364",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0365",
@@ -7662,7 +8061,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念365\n\nRust概念",
-    "slug": "rust概念365"
+    "slug": "rust概念365",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0366",
@@ -7683,7 +8083,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念366\n\nRust概念",
-    "slug": "rust概念366"
+    "slug": "rust概念366",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0367",
@@ -7704,7 +8105,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念367\n\nRust概念",
-    "slug": "rust概念367"
+    "slug": "rust概念367",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0368",
@@ -7725,7 +8127,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念368\n\nRust概念",
-    "slug": "rust概念368"
+    "slug": "rust概念368",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0369",
@@ -7746,7 +8149,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念369\n\nRust概念",
-    "slug": "rust概念369"
+    "slug": "rust概念369",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0370",
@@ -7767,7 +8171,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念370\n\nRust概念",
-    "slug": "rust概念370"
+    "slug": "rust概念370",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0371",
@@ -7788,7 +8193,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念371\n\nRust概念",
-    "slug": "rust概念371"
+    "slug": "rust概念371",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0372",
@@ -7809,7 +8215,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念372\n\nRust概念",
-    "slug": "rust概念372"
+    "slug": "rust概念372",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0373",
@@ -7830,7 +8237,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念373\n\nRust概念",
-    "slug": "rust概念373"
+    "slug": "rust概念373",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0374",
@@ -7851,7 +8259,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念374\n\nRust概念",
-    "slug": "rust概念374"
+    "slug": "rust概念374",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0375",
@@ -7872,7 +8281,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念375\n\nRust概念",
-    "slug": "rust概念375"
+    "slug": "rust概念375",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0376",
@@ -7893,7 +8303,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念376\n\nRust概念",
-    "slug": "rust概念376"
+    "slug": "rust概念376",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0377",
@@ -7914,7 +8325,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念377\n\nRust概念",
-    "slug": "rust概念377"
+    "slug": "rust概念377",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0378",
@@ -7935,7 +8347,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念378\n\nRust概念",
-    "slug": "rust概念378"
+    "slug": "rust概念378",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0379",
@@ -7956,7 +8369,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念379\n\nRust概念",
-    "slug": "rust概念379"
+    "slug": "rust概念379",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0380",
@@ -7977,7 +8391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念380\n\nRust概念",
-    "slug": "rust概念380"
+    "slug": "rust概念380",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0381",
@@ -7998,7 +8413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念381\n\nRust概念",
-    "slug": "rust概念381"
+    "slug": "rust概念381",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0382",
@@ -8019,7 +8435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念382\n\nRust概念",
-    "slug": "rust概念382"
+    "slug": "rust概念382",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0383",
@@ -8040,7 +8457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念383\n\nRust概念",
-    "slug": "rust概念383"
+    "slug": "rust概念383",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0384",
@@ -8061,7 +8479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念384\n\nRust概念",
-    "slug": "rust概念384"
+    "slug": "rust概念384",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0385",
@@ -8082,7 +8501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念385\n\nRust概念",
-    "slug": "rust概念385"
+    "slug": "rust概念385",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0386",
@@ -8103,7 +8523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念386\n\nRust概念",
-    "slug": "rust概念386"
+    "slug": "rust概念386",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0387",
@@ -8124,7 +8545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念387\n\nRust概念",
-    "slug": "rust概念387"
+    "slug": "rust概念387",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0388",
@@ -8145,7 +8567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念388\n\nRust概念",
-    "slug": "rust概念388"
+    "slug": "rust概念388",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0389",
@@ -8166,7 +8589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念389\n\nRust概念",
-    "slug": "rust概念389"
+    "slug": "rust概念389",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0390",
@@ -8187,7 +8611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念390\n\nRust概念",
-    "slug": "rust概念390"
+    "slug": "rust概念390",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0391",
@@ -8208,7 +8633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念391\n\nRust概念",
-    "slug": "rust概念391"
+    "slug": "rust概念391",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0392",
@@ -8229,7 +8655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念392\n\nRust概念",
-    "slug": "rust概念392"
+    "slug": "rust概念392",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0393",
@@ -8250,7 +8677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念393\n\nRust概念",
-    "slug": "rust概念393"
+    "slug": "rust概念393",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0394",
@@ -8271,7 +8699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念394\n\nRust概念",
-    "slug": "rust概念394"
+    "slug": "rust概念394",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0395",
@@ -8292,7 +8721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念395\n\nRust概念",
-    "slug": "rust概念395"
+    "slug": "rust概念395",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0396",
@@ -8313,7 +8743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念396\n\nRust概念",
-    "slug": "rust概念396"
+    "slug": "rust概念396",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0397",
@@ -8334,7 +8765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念397\n\nRust概念",
-    "slug": "rust概念397"
+    "slug": "rust概念397",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0398",
@@ -8355,7 +8787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念398\n\nRust概念",
-    "slug": "rust概念398"
+    "slug": "rust概念398",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0399",
@@ -8376,7 +8809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念399\n\nRust概念",
-    "slug": "rust概念399"
+    "slug": "rust概念399",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0400",
@@ -8397,7 +8831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念400\n\nRust概念",
-    "slug": "rust概念400"
+    "slug": "rust概念400",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0401",
@@ -8418,7 +8853,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念401\n\nRust概念",
-    "slug": "rust概念401"
+    "slug": "rust概念401",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0402",
@@ -8439,7 +8875,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念402\n\nRust概念",
-    "slug": "rust概念402"
+    "slug": "rust概念402",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0403",
@@ -8460,7 +8897,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念403\n\nRust概念",
-    "slug": "rust概念403"
+    "slug": "rust概念403",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0404",
@@ -8481,7 +8919,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念404\n\nRust概念",
-    "slug": "rust概念404"
+    "slug": "rust概念404",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0405",
@@ -8502,7 +8941,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念405\n\nRust概念",
-    "slug": "rust概念405"
+    "slug": "rust概念405",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0406",
@@ -8523,7 +8963,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念406\n\nRust概念",
-    "slug": "rust概念406"
+    "slug": "rust概念406",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0407",
@@ -8544,7 +8985,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念407\n\nRust概念",
-    "slug": "rust概念407"
+    "slug": "rust概念407",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0408",
@@ -8565,7 +9007,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念408\n\nRust概念",
-    "slug": "rust概念408"
+    "slug": "rust概念408",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0409",
@@ -8586,7 +9029,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念409\n\nRust概念",
-    "slug": "rust概念409"
+    "slug": "rust概念409",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0410",
@@ -8607,7 +9051,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念410\n\nRust概念",
-    "slug": "rust概念410"
+    "slug": "rust概念410",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0411",
@@ -8628,7 +9073,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念411\n\nRust概念",
-    "slug": "rust概念411"
+    "slug": "rust概念411",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0412",
@@ -8649,7 +9095,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念412\n\nRust概念",
-    "slug": "rust概念412"
+    "slug": "rust概念412",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0413",
@@ -8670,7 +9117,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念413\n\nRust概念",
-    "slug": "rust概念413"
+    "slug": "rust概念413",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0414",
@@ -8691,7 +9139,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念414\n\nRust概念",
-    "slug": "rust概念414"
+    "slug": "rust概念414",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0415",
@@ -8712,7 +9161,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念415\n\nRust概念",
-    "slug": "rust概念415"
+    "slug": "rust概念415",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0416",
@@ -8733,7 +9183,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念416\n\nRust概念",
-    "slug": "rust概念416"
+    "slug": "rust概念416",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0417",
@@ -8754,7 +9205,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念417\n\nRust概念",
-    "slug": "rust概念417"
+    "slug": "rust概念417",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0418",
@@ -8775,7 +9227,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念418\n\nRust概念",
-    "slug": "rust概念418"
+    "slug": "rust概念418",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0419",
@@ -8796,7 +9249,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念419\n\nRust概念",
-    "slug": "rust概念419"
+    "slug": "rust概念419",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0420",
@@ -8817,7 +9271,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念420\n\nRust概念",
-    "slug": "rust概念420"
+    "slug": "rust概念420",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0421",
@@ -8838,7 +9293,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念421\n\nRust概念",
-    "slug": "rust概念421"
+    "slug": "rust概念421",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0422",
@@ -8859,7 +9315,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念422\n\nRust概念",
-    "slug": "rust概念422"
+    "slug": "rust概念422",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0423",
@@ -8880,7 +9337,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念423\n\nRust概念",
-    "slug": "rust概念423"
+    "slug": "rust概念423",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0424",
@@ -8901,7 +9359,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念424\n\nRust概念",
-    "slug": "rust概念424"
+    "slug": "rust概念424",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0425",
@@ -8922,7 +9381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念425\n\nRust概念",
-    "slug": "rust概念425"
+    "slug": "rust概念425",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0426",
@@ -8943,7 +9403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念426\n\nRust概念",
-    "slug": "rust概念426"
+    "slug": "rust概念426",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0427",
@@ -8964,7 +9425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念427\n\nRust概念",
-    "slug": "rust概念427"
+    "slug": "rust概念427",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0428",
@@ -8985,7 +9447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念428\n\nRust概念",
-    "slug": "rust概念428"
+    "slug": "rust概念428",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0429",
@@ -9006,7 +9469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念429\n\nRust概念",
-    "slug": "rust概念429"
+    "slug": "rust概念429",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0430",
@@ -9027,7 +9491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念430\n\nRust概念",
-    "slug": "rust概念430"
+    "slug": "rust概念430",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0431",
@@ -9048,7 +9513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念431\n\nRust概念",
-    "slug": "rust概念431"
+    "slug": "rust概念431",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0432",
@@ -9069,7 +9535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念432\n\nRust概念",
-    "slug": "rust概念432"
+    "slug": "rust概念432",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0433",
@@ -9090,7 +9557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念433\n\nRust概念",
-    "slug": "rust概念433"
+    "slug": "rust概念433",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0434",
@@ -9111,7 +9579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念434\n\nRust概念",
-    "slug": "rust概念434"
+    "slug": "rust概念434",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0435",
@@ -9132,7 +9601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念435\n\nRust概念",
-    "slug": "rust概念435"
+    "slug": "rust概念435",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0436",
@@ -9153,7 +9623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念436\n\nRust概念",
-    "slug": "rust概念436"
+    "slug": "rust概念436",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0437",
@@ -9174,7 +9645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念437\n\nRust概念",
-    "slug": "rust概念437"
+    "slug": "rust概念437",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0438",
@@ -9195,7 +9667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念438\n\nRust概念",
-    "slug": "rust概念438"
+    "slug": "rust概念438",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0439",
@@ -9216,7 +9689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念439\n\nRust概念",
-    "slug": "rust概念439"
+    "slug": "rust概念439",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0440",
@@ -9237,7 +9711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念440\n\nRust概念",
-    "slug": "rust概念440"
+    "slug": "rust概念440",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0441",
@@ -9258,7 +9733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念441\n\nRust概念",
-    "slug": "rust概念441"
+    "slug": "rust概念441",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0442",
@@ -9279,7 +9755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念442\n\nRust概念",
-    "slug": "rust概念442"
+    "slug": "rust概念442",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0443",
@@ -9300,7 +9777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念443\n\nRust概念",
-    "slug": "rust概念443"
+    "slug": "rust概念443",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0444",
@@ -9321,7 +9799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念444\n\nRust概念",
-    "slug": "rust概念444"
+    "slug": "rust概念444",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0445",
@@ -9342,7 +9821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念445\n\nRust概念",
-    "slug": "rust概念445"
+    "slug": "rust概念445",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0446",
@@ -9363,7 +9843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念446\n\nRust概念",
-    "slug": "rust概念446"
+    "slug": "rust概念446",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0447",
@@ -9384,7 +9865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念447\n\nRust概念",
-    "slug": "rust概念447"
+    "slug": "rust概念447",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0448",
@@ -9405,7 +9887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念448\n\nRust概念",
-    "slug": "rust概念448"
+    "slug": "rust概念448",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0449",
@@ -9426,7 +9909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念449\n\nRust概念",
-    "slug": "rust概念449"
+    "slug": "rust概念449",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0450",
@@ -9447,7 +9931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念450\n\nRust概念",
-    "slug": "rust概念450"
+    "slug": "rust概念450",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0451",
@@ -9468,7 +9953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念451\n\nRust概念",
-    "slug": "rust概念451"
+    "slug": "rust概念451",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0452",
@@ -9489,7 +9975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念452\n\nRust概念",
-    "slug": "rust概念452"
+    "slug": "rust概念452",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0453",
@@ -9510,7 +9997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念453\n\nRust概念",
-    "slug": "rust概念453"
+    "slug": "rust概念453",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0454",
@@ -9531,7 +10019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念454\n\nRust概念",
-    "slug": "rust概念454"
+    "slug": "rust概念454",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0455",
@@ -9552,7 +10041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念455\n\nRust概念",
-    "slug": "rust概念455"
+    "slug": "rust概念455",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0456",
@@ -9573,7 +10063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念456\n\nRust概念",
-    "slug": "rust概念456"
+    "slug": "rust概念456",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0457",
@@ -9594,7 +10085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念457\n\nRust概念",
-    "slug": "rust概念457"
+    "slug": "rust概念457",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0458",
@@ -9615,7 +10107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念458\n\nRust概念",
-    "slug": "rust概念458"
+    "slug": "rust概念458",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0459",
@@ -9636,7 +10129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念459\n\nRust概念",
-    "slug": "rust概念459"
+    "slug": "rust概念459",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0460",
@@ -9657,7 +10151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念460\n\nRust概念",
-    "slug": "rust概念460"
+    "slug": "rust概念460",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0461",
@@ -9678,7 +10173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念461\n\nRust概念",
-    "slug": "rust概念461"
+    "slug": "rust概念461",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0462",
@@ -9699,7 +10195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念462\n\nRust概念",
-    "slug": "rust概念462"
+    "slug": "rust概念462",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0463",
@@ -9720,7 +10217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念463\n\nRust概念",
-    "slug": "rust概念463"
+    "slug": "rust概念463",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0464",
@@ -9741,7 +10239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念464\n\nRust概念",
-    "slug": "rust概念464"
+    "slug": "rust概念464",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0465",
@@ -9762,7 +10261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念465\n\nRust概念",
-    "slug": "rust概念465"
+    "slug": "rust概念465",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0466",
@@ -9783,7 +10283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念466\n\nRust概念",
-    "slug": "rust概念466"
+    "slug": "rust概念466",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0467",
@@ -9804,7 +10305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念467\n\nRust概念",
-    "slug": "rust概念467"
+    "slug": "rust概念467",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0468",
@@ -9825,7 +10327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念468\n\nRust概念",
-    "slug": "rust概念468"
+    "slug": "rust概念468",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0469",
@@ -9846,7 +10349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念469\n\nRust概念",
-    "slug": "rust概念469"
+    "slug": "rust概念469",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0470",
@@ -9867,7 +10371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念470\n\nRust概念",
-    "slug": "rust概念470"
+    "slug": "rust概念470",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0471",
@@ -9888,7 +10393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念471\n\nRust概念",
-    "slug": "rust概念471"
+    "slug": "rust概念471",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0472",
@@ -9909,7 +10415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念472\n\nRust概念",
-    "slug": "rust概念472"
+    "slug": "rust概念472",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0473",
@@ -9930,7 +10437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念473\n\nRust概念",
-    "slug": "rust概念473"
+    "slug": "rust概念473",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0474",
@@ -9951,7 +10459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念474\n\nRust概念",
-    "slug": "rust概念474"
+    "slug": "rust概念474",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0475",
@@ -9972,7 +10481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念475\n\nRust概念",
-    "slug": "rust概念475"
+    "slug": "rust概念475",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0476",
@@ -9993,7 +10503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念476\n\nRust概念",
-    "slug": "rust概念476"
+    "slug": "rust概念476",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0477",
@@ -10014,7 +10525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念477\n\nRust概念",
-    "slug": "rust概念477"
+    "slug": "rust概念477",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0478",
@@ -10035,7 +10547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念478\n\nRust概念",
-    "slug": "rust概念478"
+    "slug": "rust概念478",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0479",
@@ -10056,7 +10569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念479\n\nRust概念",
-    "slug": "rust概念479"
+    "slug": "rust概念479",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0480",
@@ -10077,7 +10591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念480\n\nRust概念",
-    "slug": "rust概念480"
+    "slug": "rust概念480",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0481",
@@ -10098,7 +10613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念481\n\nRust概念",
-    "slug": "rust概念481"
+    "slug": "rust概念481",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0482",
@@ -10119,7 +10635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念482\n\nRust概念",
-    "slug": "rust概念482"
+    "slug": "rust概念482",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0483",
@@ -10140,7 +10657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念483\n\nRust概念",
-    "slug": "rust概念483"
+    "slug": "rust概念483",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0484",
@@ -10161,7 +10679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念484\n\nRust概念",
-    "slug": "rust概念484"
+    "slug": "rust概念484",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0485",
@@ -10182,7 +10701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念485\n\nRust概念",
-    "slug": "rust概念485"
+    "slug": "rust概念485",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0486",
@@ -10203,7 +10723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念486\n\nRust概念",
-    "slug": "rust概念486"
+    "slug": "rust概念486",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0487",
@@ -10224,7 +10745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念487\n\nRust概念",
-    "slug": "rust概念487"
+    "slug": "rust概念487",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0488",
@@ -10245,7 +10767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念488\n\nRust概念",
-    "slug": "rust概念488"
+    "slug": "rust概念488",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0489",
@@ -10266,7 +10789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念489\n\nRust概念",
-    "slug": "rust概念489"
+    "slug": "rust概念489",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0490",
@@ -10287,7 +10811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念490\n\nRust概念",
-    "slug": "rust概念490"
+    "slug": "rust概念490",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0491",
@@ -10308,7 +10833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念491\n\nRust概念",
-    "slug": "rust概念491"
+    "slug": "rust概念491",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0492",
@@ -10329,7 +10855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念492\n\nRust概念",
-    "slug": "rust概念492"
+    "slug": "rust概念492",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0493",
@@ -10350,7 +10877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念493\n\nRust概念",
-    "slug": "rust概念493"
+    "slug": "rust概念493",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0494",
@@ -10371,7 +10899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念494\n\nRust概念",
-    "slug": "rust概念494"
+    "slug": "rust概念494",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0495",
@@ -10392,7 +10921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念495\n\nRust概念",
-    "slug": "rust概念495"
+    "slug": "rust概念495",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0496",
@@ -10413,7 +10943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念496\n\nRust概念",
-    "slug": "rust概念496"
+    "slug": "rust概念496",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0497",
@@ -10434,7 +10965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念497\n\nRust概念",
-    "slug": "rust概念497"
+    "slug": "rust概念497",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0498",
@@ -10455,7 +10987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念498\n\nRust概念",
-    "slug": "rust概念498"
+    "slug": "rust概念498",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0499",
@@ -10476,7 +11009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念499\n\nRust概念",
-    "slug": "rust概念499"
+    "slug": "rust概念499",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0500",
@@ -10497,7 +11031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念500\n\nRust概念",
-    "slug": "rust概念500"
+    "slug": "rust概念500",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0501",
@@ -10518,7 +11053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念501\n\nRust概念",
-    "slug": "rust概念501"
+    "slug": "rust概念501",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0502",
@@ -10539,7 +11075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念502\n\nRust概念",
-    "slug": "rust概念502"
+    "slug": "rust概念502",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0503",
@@ -10560,7 +11097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念503\n\nRust概念",
-    "slug": "rust概念503"
+    "slug": "rust概念503",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0504",
@@ -10581,7 +11119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念504\n\nRust概念",
-    "slug": "rust概念504"
+    "slug": "rust概念504",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0505",
@@ -10602,7 +11141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念505\n\nRust概念",
-    "slug": "rust概念505"
+    "slug": "rust概念505",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0506",
@@ -10623,7 +11163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念506\n\nRust概念",
-    "slug": "rust概念506"
+    "slug": "rust概念506",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0507",
@@ -10644,7 +11185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念507\n\nRust概念",
-    "slug": "rust概念507"
+    "slug": "rust概念507",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0508",
@@ -10665,7 +11207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念508\n\nRust概念",
-    "slug": "rust概念508"
+    "slug": "rust概念508",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0509",
@@ -10686,7 +11229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念509\n\nRust概念",
-    "slug": "rust概念509"
+    "slug": "rust概念509",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0510",
@@ -10707,7 +11251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念510\n\nRust概念",
-    "slug": "rust概念510"
+    "slug": "rust概念510",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0511",
@@ -10728,7 +11273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念511\n\nRust概念",
-    "slug": "rust概念511"
+    "slug": "rust概念511",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0512",
@@ -10749,7 +11295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念512\n\nRust概念",
-    "slug": "rust概念512"
+    "slug": "rust概念512",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0513",
@@ -10770,7 +11317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念513\n\nRust概念",
-    "slug": "rust概念513"
+    "slug": "rust概念513",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0514",
@@ -10791,7 +11339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念514\n\nRust概念",
-    "slug": "rust概念514"
+    "slug": "rust概念514",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0515",
@@ -10812,7 +11361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念515\n\nRust概念",
-    "slug": "rust概念515"
+    "slug": "rust概念515",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0516",
@@ -10833,7 +11383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念516\n\nRust概念",
-    "slug": "rust概念516"
+    "slug": "rust概念516",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0517",
@@ -10854,7 +11405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念517\n\nRust概念",
-    "slug": "rust概念517"
+    "slug": "rust概念517",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0518",
@@ -10875,7 +11427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念518\n\nRust概念",
-    "slug": "rust概念518"
+    "slug": "rust概念518",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0519",
@@ -10896,7 +11449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念519\n\nRust概念",
-    "slug": "rust概念519"
+    "slug": "rust概念519",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0520",
@@ -10917,7 +11471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念520\n\nRust概念",
-    "slug": "rust概念520"
+    "slug": "rust概念520",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0521",
@@ -10938,7 +11493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念521\n\nRust概念",
-    "slug": "rust概念521"
+    "slug": "rust概念521",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0522",
@@ -10959,7 +11515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念522\n\nRust概念",
-    "slug": "rust概念522"
+    "slug": "rust概念522",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0523",
@@ -10980,7 +11537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念523\n\nRust概念",
-    "slug": "rust概念523"
+    "slug": "rust概念523",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0524",
@@ -11001,7 +11559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念524\n\nRust概念",
-    "slug": "rust概念524"
+    "slug": "rust概念524",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0525",
@@ -11022,7 +11581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念525\n\nRust概念",
-    "slug": "rust概念525"
+    "slug": "rust概念525",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0526",
@@ -11043,7 +11603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念526\n\nRust概念",
-    "slug": "rust概念526"
+    "slug": "rust概念526",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0527",
@@ -11064,7 +11625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念527\n\nRust概念",
-    "slug": "rust概念527"
+    "slug": "rust概念527",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0528",
@@ -11085,7 +11647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念528\n\nRust概念",
-    "slug": "rust概念528"
+    "slug": "rust概念528",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0529",
@@ -11106,7 +11669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念529\n\nRust概念",
-    "slug": "rust概念529"
+    "slug": "rust概念529",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0530",
@@ -11127,7 +11691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念530\n\nRust概念",
-    "slug": "rust概念530"
+    "slug": "rust概念530",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0531",
@@ -11148,7 +11713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念531\n\nRust概念",
-    "slug": "rust概念531"
+    "slug": "rust概念531",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0532",
@@ -11169,7 +11735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念532\n\nRust概念",
-    "slug": "rust概念532"
+    "slug": "rust概念532",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0533",
@@ -11190,7 +11757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念533\n\nRust概念",
-    "slug": "rust概念533"
+    "slug": "rust概念533",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0534",
@@ -11211,7 +11779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念534\n\nRust概念",
-    "slug": "rust概念534"
+    "slug": "rust概念534",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0535",
@@ -11232,7 +11801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念535\n\nRust概念",
-    "slug": "rust概念535"
+    "slug": "rust概念535",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0536",
@@ -11253,7 +11823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念536\n\nRust概念",
-    "slug": "rust概念536"
+    "slug": "rust概念536",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0537",
@@ -11274,7 +11845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念537\n\nRust概念",
-    "slug": "rust概念537"
+    "slug": "rust概念537",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0538",
@@ -11295,7 +11867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念538\n\nRust概念",
-    "slug": "rust概念538"
+    "slug": "rust概念538",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0539",
@@ -11316,7 +11889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念539\n\nRust概念",
-    "slug": "rust概念539"
+    "slug": "rust概念539",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0540",
@@ -11337,7 +11911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念540\n\nRust概念",
-    "slug": "rust概念540"
+    "slug": "rust概念540",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0541",
@@ -11358,7 +11933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念541\n\nRust概念",
-    "slug": "rust概念541"
+    "slug": "rust概念541",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0542",
@@ -11379,7 +11955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念542\n\nRust概念",
-    "slug": "rust概念542"
+    "slug": "rust概念542",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0543",
@@ -11400,7 +11977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念543\n\nRust概念",
-    "slug": "rust概念543"
+    "slug": "rust概念543",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0544",
@@ -11421,7 +11999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念544\n\nRust概念",
-    "slug": "rust概念544"
+    "slug": "rust概念544",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0545",
@@ -11442,7 +12021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念545\n\nRust概念",
-    "slug": "rust概念545"
+    "slug": "rust概念545",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0546",
@@ -11463,7 +12043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念546\n\nRust概念",
-    "slug": "rust概念546"
+    "slug": "rust概念546",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0547",
@@ -11484,7 +12065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念547\n\nRust概念",
-    "slug": "rust概念547"
+    "slug": "rust概念547",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0548",
@@ -11505,7 +12087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念548\n\nRust概念",
-    "slug": "rust概念548"
+    "slug": "rust概念548",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0549",
@@ -11526,7 +12109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念549\n\nRust概念",
-    "slug": "rust概念549"
+    "slug": "rust概念549",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0550",
@@ -11547,7 +12131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念550\n\nRust概念",
-    "slug": "rust概念550"
+    "slug": "rust概念550",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0551",
@@ -11568,7 +12153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念551\n\nRust概念",
-    "slug": "rust概念551"
+    "slug": "rust概念551",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0552",
@@ -11589,7 +12175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念552\n\nRust概念",
-    "slug": "rust概念552"
+    "slug": "rust概念552",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0553",
@@ -11610,7 +12197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念553\n\nRust概念",
-    "slug": "rust概念553"
+    "slug": "rust概念553",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0554",
@@ -11631,7 +12219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念554\n\nRust概念",
-    "slug": "rust概念554"
+    "slug": "rust概念554",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0555",
@@ -11652,7 +12241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念555\n\nRust概念",
-    "slug": "rust概念555"
+    "slug": "rust概念555",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0556",
@@ -11673,7 +12263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念556\n\nRust概念",
-    "slug": "rust概念556"
+    "slug": "rust概念556",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0557",
@@ -11694,7 +12285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念557\n\nRust概念",
-    "slug": "rust概念557"
+    "slug": "rust概念557",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0558",
@@ -11715,7 +12307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念558\n\nRust概念",
-    "slug": "rust概念558"
+    "slug": "rust概念558",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0559",
@@ -11736,7 +12329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念559\n\nRust概念",
-    "slug": "rust概念559"
+    "slug": "rust概念559",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0560",
@@ -11757,7 +12351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念560\n\nRust概念",
-    "slug": "rust概念560"
+    "slug": "rust概念560",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0561",
@@ -11778,7 +12373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念561\n\nRust概念",
-    "slug": "rust概念561"
+    "slug": "rust概念561",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0562",
@@ -11799,7 +12395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念562\n\nRust概念",
-    "slug": "rust概念562"
+    "slug": "rust概念562",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0563",
@@ -11820,7 +12417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念563\n\nRust概念",
-    "slug": "rust概念563"
+    "slug": "rust概念563",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0564",
@@ -11841,7 +12439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念564\n\nRust概念",
-    "slug": "rust概念564"
+    "slug": "rust概念564",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0565",
@@ -11862,7 +12461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念565\n\nRust概念",
-    "slug": "rust概念565"
+    "slug": "rust概念565",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0566",
@@ -11883,7 +12483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念566\n\nRust概念",
-    "slug": "rust概念566"
+    "slug": "rust概念566",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0567",
@@ -11904,7 +12505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念567\n\nRust概念",
-    "slug": "rust概念567"
+    "slug": "rust概念567",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0568",
@@ -11925,7 +12527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念568\n\nRust概念",
-    "slug": "rust概念568"
+    "slug": "rust概念568",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0569",
@@ -11946,7 +12549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念569\n\nRust概念",
-    "slug": "rust概念569"
+    "slug": "rust概念569",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0570",
@@ -11967,7 +12571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念570\n\nRust概念",
-    "slug": "rust概念570"
+    "slug": "rust概念570",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0571",
@@ -11988,7 +12593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念571\n\nRust概念",
-    "slug": "rust概念571"
+    "slug": "rust概念571",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0572",
@@ -12009,7 +12615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念572\n\nRust概念",
-    "slug": "rust概念572"
+    "slug": "rust概念572",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0573",
@@ -12030,7 +12637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念573\n\nRust概念",
-    "slug": "rust概念573"
+    "slug": "rust概念573",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0574",
@@ -12051,7 +12659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念574\n\nRust概念",
-    "slug": "rust概念574"
+    "slug": "rust概念574",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0575",
@@ -12072,7 +12681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念575\n\nRust概念",
-    "slug": "rust概念575"
+    "slug": "rust概念575",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0576",
@@ -12093,7 +12703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念576\n\nRust概念",
-    "slug": "rust概念576"
+    "slug": "rust概念576",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0577",
@@ -12114,7 +12725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念577\n\nRust概念",
-    "slug": "rust概念577"
+    "slug": "rust概念577",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0578",
@@ -12135,7 +12747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念578\n\nRust概念",
-    "slug": "rust概念578"
+    "slug": "rust概念578",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0579",
@@ -12156,7 +12769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念579\n\nRust概念",
-    "slug": "rust概念579"
+    "slug": "rust概念579",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0580",
@@ -12177,7 +12791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念580\n\nRust概念",
-    "slug": "rust概念580"
+    "slug": "rust概念580",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0581",
@@ -12198,7 +12813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念581\n\nRust概念",
-    "slug": "rust概念581"
+    "slug": "rust概念581",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0582",
@@ -12219,7 +12835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念582\n\nRust概念",
-    "slug": "rust概念582"
+    "slug": "rust概念582",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0583",
@@ -12240,7 +12857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念583\n\nRust概念",
-    "slug": "rust概念583"
+    "slug": "rust概念583",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0584",
@@ -12261,7 +12879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念584\n\nRust概念",
-    "slug": "rust概念584"
+    "slug": "rust概念584",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0585",
@@ -12282,7 +12901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念585\n\nRust概念",
-    "slug": "rust概念585"
+    "slug": "rust概念585",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0586",
@@ -12303,7 +12923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念586\n\nRust概念",
-    "slug": "rust概念586"
+    "slug": "rust概念586",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0587",
@@ -12324,7 +12945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念587\n\nRust概念",
-    "slug": "rust概念587"
+    "slug": "rust概念587",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0588",
@@ -12345,7 +12967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念588\n\nRust概念",
-    "slug": "rust概念588"
+    "slug": "rust概念588",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0589",
@@ -12366,7 +12989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念589\n\nRust概念",
-    "slug": "rust概念589"
+    "slug": "rust概念589",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0590",
@@ -12387,7 +13011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念590\n\nRust概念",
-    "slug": "rust概念590"
+    "slug": "rust概念590",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0591",
@@ -12408,7 +13033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念591\n\nRust概念",
-    "slug": "rust概念591"
+    "slug": "rust概念591",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0592",
@@ -12429,7 +13055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念592\n\nRust概念",
-    "slug": "rust概念592"
+    "slug": "rust概念592",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0593",
@@ -12450,7 +13077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念593\n\nRust概念",
-    "slug": "rust概念593"
+    "slug": "rust概念593",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0594",
@@ -12471,7 +13099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念594\n\nRust概念",
-    "slug": "rust概念594"
+    "slug": "rust概念594",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0595",
@@ -12492,7 +13121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念595\n\nRust概念",
-    "slug": "rust概念595"
+    "slug": "rust概念595",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0596",
@@ -12513,7 +13143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念596\n\nRust概念",
-    "slug": "rust概念596"
+    "slug": "rust概念596",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0597",
@@ -12534,7 +13165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念597\n\nRust概念",
-    "slug": "rust概念597"
+    "slug": "rust概念597",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0598",
@@ -12555,7 +13187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念598\n\nRust概念",
-    "slug": "rust概念598"
+    "slug": "rust概念598",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0599",
@@ -12576,7 +13209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念599\n\nRust概念",
-    "slug": "rust概念599"
+    "slug": "rust概念599",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0600",
@@ -12597,7 +13231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念600\n\nRust概念",
-    "slug": "rust概念600"
+    "slug": "rust概念600",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0601",
@@ -12618,7 +13253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念601\n\nRust概念",
-    "slug": "rust概念601"
+    "slug": "rust概念601",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0602",
@@ -12639,7 +13275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念602\n\nRust概念",
-    "slug": "rust概念602"
+    "slug": "rust概念602",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0603",
@@ -12660,7 +13297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念603\n\nRust概念",
-    "slug": "rust概念603"
+    "slug": "rust概念603",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0604",
@@ -12681,7 +13319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念604\n\nRust概念",
-    "slug": "rust概念604"
+    "slug": "rust概念604",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0605",
@@ -12702,7 +13341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念605\n\nRust概念",
-    "slug": "rust概念605"
+    "slug": "rust概念605",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0606",
@@ -12723,7 +13363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念606\n\nRust概念",
-    "slug": "rust概念606"
+    "slug": "rust概念606",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0607",
@@ -12744,7 +13385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念607\n\nRust概念",
-    "slug": "rust概念607"
+    "slug": "rust概念607",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0608",
@@ -12765,7 +13407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念608\n\nRust概念",
-    "slug": "rust概念608"
+    "slug": "rust概念608",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0609",
@@ -12786,7 +13429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念609\n\nRust概念",
-    "slug": "rust概念609"
+    "slug": "rust概念609",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0610",
@@ -12807,7 +13451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念610\n\nRust概念",
-    "slug": "rust概念610"
+    "slug": "rust概念610",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0611",
@@ -12828,7 +13473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念611\n\nRust概念",
-    "slug": "rust概念611"
+    "slug": "rust概念611",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0612",
@@ -12849,7 +13495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念612\n\nRust概念",
-    "slug": "rust概念612"
+    "slug": "rust概念612",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0613",
@@ -12870,7 +13517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念613\n\nRust概念",
-    "slug": "rust概念613"
+    "slug": "rust概念613",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0614",
@@ -12891,7 +13539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念614\n\nRust概念",
-    "slug": "rust概念614"
+    "slug": "rust概念614",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0615",
@@ -12912,7 +13561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念615\n\nRust概念",
-    "slug": "rust概念615"
+    "slug": "rust概念615",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0616",
@@ -12933,7 +13583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念616\n\nRust概念",
-    "slug": "rust概念616"
+    "slug": "rust概念616",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0617",
@@ -12954,7 +13605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念617\n\nRust概念",
-    "slug": "rust概念617"
+    "slug": "rust概念617",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0618",
@@ -12975,7 +13627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念618\n\nRust概念",
-    "slug": "rust概念618"
+    "slug": "rust概念618",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0619",
@@ -12996,7 +13649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念619\n\nRust概念",
-    "slug": "rust概念619"
+    "slug": "rust概念619",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0620",
@@ -13017,7 +13671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念620\n\nRust概念",
-    "slug": "rust概念620"
+    "slug": "rust概念620",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0621",
@@ -13038,7 +13693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念621\n\nRust概念",
-    "slug": "rust概念621"
+    "slug": "rust概念621",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0622",
@@ -13059,7 +13715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念622\n\nRust概念",
-    "slug": "rust概念622"
+    "slug": "rust概念622",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0623",
@@ -13080,7 +13737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念623\n\nRust概念",
-    "slug": "rust概念623"
+    "slug": "rust概念623",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0624",
@@ -13101,7 +13759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念624\n\nRust概念",
-    "slug": "rust概念624"
+    "slug": "rust概念624",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0625",
@@ -13122,7 +13781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念625\n\nRust概念",
-    "slug": "rust概念625"
+    "slug": "rust概念625",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0626",
@@ -13143,7 +13803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念626\n\nRust概念",
-    "slug": "rust概念626"
+    "slug": "rust概念626",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0627",
@@ -13164,7 +13825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念627\n\nRust概念",
-    "slug": "rust概念627"
+    "slug": "rust概念627",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0628",
@@ -13185,7 +13847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念628\n\nRust概念",
-    "slug": "rust概念628"
+    "slug": "rust概念628",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0629",
@@ -13206,7 +13869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念629\n\nRust概念",
-    "slug": "rust概念629"
+    "slug": "rust概念629",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0630",
@@ -13227,7 +13891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念630\n\nRust概念",
-    "slug": "rust概念630"
+    "slug": "rust概念630",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0631",
@@ -13248,7 +13913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念631\n\nRust概念",
-    "slug": "rust概念631"
+    "slug": "rust概念631",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0632",
@@ -13269,7 +13935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念632\n\nRust概念",
-    "slug": "rust概念632"
+    "slug": "rust概念632",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0633",
@@ -13290,7 +13957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念633\n\nRust概念",
-    "slug": "rust概念633"
+    "slug": "rust概念633",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0634",
@@ -13311,7 +13979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念634\n\nRust概念",
-    "slug": "rust概念634"
+    "slug": "rust概念634",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0635",
@@ -13332,7 +14001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念635\n\nRust概念",
-    "slug": "rust概念635"
+    "slug": "rust概念635",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0636",
@@ -13353,7 +14023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念636\n\nRust概念",
-    "slug": "rust概念636"
+    "slug": "rust概念636",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0637",
@@ -13374,7 +14045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念637\n\nRust概念",
-    "slug": "rust概念637"
+    "slug": "rust概念637",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0638",
@@ -13395,7 +14067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念638\n\nRust概念",
-    "slug": "rust概念638"
+    "slug": "rust概念638",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0639",
@@ -13416,7 +14089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念639\n\nRust概念",
-    "slug": "rust概念639"
+    "slug": "rust概念639",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0640",
@@ -13437,7 +14111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念640\n\nRust概念",
-    "slug": "rust概念640"
+    "slug": "rust概念640",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0641",
@@ -13458,7 +14133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念641\n\nRust概念",
-    "slug": "rust概念641"
+    "slug": "rust概念641",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0642",
@@ -13479,7 +14155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念642\n\nRust概念",
-    "slug": "rust概念642"
+    "slug": "rust概念642",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0643",
@@ -13500,7 +14177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念643\n\nRust概念",
-    "slug": "rust概念643"
+    "slug": "rust概念643",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0644",
@@ -13521,7 +14199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念644\n\nRust概念",
-    "slug": "rust概念644"
+    "slug": "rust概念644",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0645",
@@ -13542,7 +14221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念645\n\nRust概念",
-    "slug": "rust概念645"
+    "slug": "rust概念645",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0646",
@@ -13563,7 +14243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念646\n\nRust概念",
-    "slug": "rust概念646"
+    "slug": "rust概念646",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0647",
@@ -13584,7 +14265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念647\n\nRust概念",
-    "slug": "rust概念647"
+    "slug": "rust概念647",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0648",
@@ -13605,7 +14287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念648\n\nRust概念",
-    "slug": "rust概念648"
+    "slug": "rust概念648",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0649",
@@ -13626,7 +14309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念649\n\nRust概念",
-    "slug": "rust概念649"
+    "slug": "rust概念649",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0650",
@@ -13647,7 +14331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念650\n\nRust概念",
-    "slug": "rust概念650"
+    "slug": "rust概念650",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0651",
@@ -13668,7 +14353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念651\n\nRust概念",
-    "slug": "rust概念651"
+    "slug": "rust概念651",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0652",
@@ -13689,7 +14375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念652\n\nRust概念",
-    "slug": "rust概念652"
+    "slug": "rust概念652",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0653",
@@ -13710,7 +14397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念653\n\nRust概念",
-    "slug": "rust概念653"
+    "slug": "rust概念653",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0654",
@@ -13731,7 +14419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念654\n\nRust概念",
-    "slug": "rust概念654"
+    "slug": "rust概念654",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0655",
@@ -13752,7 +14441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念655\n\nRust概念",
-    "slug": "rust概念655"
+    "slug": "rust概念655",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0656",
@@ -13773,7 +14463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念656\n\nRust概念",
-    "slug": "rust概念656"
+    "slug": "rust概念656",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0657",
@@ -13794,7 +14485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念657\n\nRust概念",
-    "slug": "rust概念657"
+    "slug": "rust概念657",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0658",
@@ -13815,7 +14507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念658\n\nRust概念",
-    "slug": "rust概念658"
+    "slug": "rust概念658",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0659",
@@ -13836,7 +14529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念659\n\nRust概念",
-    "slug": "rust概念659"
+    "slug": "rust概念659",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0660",
@@ -13857,7 +14551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念660\n\nRust概念",
-    "slug": "rust概念660"
+    "slug": "rust概念660",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0661",
@@ -13878,7 +14573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念661\n\nRust概念",
-    "slug": "rust概念661"
+    "slug": "rust概念661",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0662",
@@ -13899,7 +14595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念662\n\nRust概念",
-    "slug": "rust概念662"
+    "slug": "rust概念662",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0663",
@@ -13920,7 +14617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念663\n\nRust概念",
-    "slug": "rust概念663"
+    "slug": "rust概念663",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0664",
@@ -13941,7 +14639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念664\n\nRust概念",
-    "slug": "rust概念664"
+    "slug": "rust概念664",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0665",
@@ -13962,7 +14661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念665\n\nRust概念",
-    "slug": "rust概念665"
+    "slug": "rust概念665",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0666",
@@ -13983,7 +14683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念666\n\nRust概念",
-    "slug": "rust概念666"
+    "slug": "rust概念666",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0667",
@@ -14004,7 +14705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念667\n\nRust概念",
-    "slug": "rust概念667"
+    "slug": "rust概念667",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0668",
@@ -14025,7 +14727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念668\n\nRust概念",
-    "slug": "rust概念668"
+    "slug": "rust概念668",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0669",
@@ -14046,7 +14749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念669\n\nRust概念",
-    "slug": "rust概念669"
+    "slug": "rust概念669",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0670",
@@ -14067,7 +14771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念670\n\nRust概念",
-    "slug": "rust概念670"
+    "slug": "rust概念670",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0671",
@@ -14088,7 +14793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念671\n\nRust概念",
-    "slug": "rust概念671"
+    "slug": "rust概念671",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0672",
@@ -14109,7 +14815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念672\n\nRust概念",
-    "slug": "rust概念672"
+    "slug": "rust概念672",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0673",
@@ -14130,7 +14837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念673\n\nRust概念",
-    "slug": "rust概念673"
+    "slug": "rust概念673",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0674",
@@ -14151,7 +14859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念674\n\nRust概念",
-    "slug": "rust概念674"
+    "slug": "rust概念674",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0675",
@@ -14172,7 +14881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念675\n\nRust概念",
-    "slug": "rust概念675"
+    "slug": "rust概念675",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0676",
@@ -14193,7 +14903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念676\n\nRust概念",
-    "slug": "rust概念676"
+    "slug": "rust概念676",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0677",
@@ -14214,7 +14925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念677\n\nRust概念",
-    "slug": "rust概念677"
+    "slug": "rust概念677",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0678",
@@ -14235,7 +14947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念678\n\nRust概念",
-    "slug": "rust概念678"
+    "slug": "rust概念678",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0679",
@@ -14256,7 +14969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念679\n\nRust概念",
-    "slug": "rust概念679"
+    "slug": "rust概念679",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0680",
@@ -14277,7 +14991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念680\n\nRust概念",
-    "slug": "rust概念680"
+    "slug": "rust概念680",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0681",
@@ -14298,7 +15013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念681\n\nRust概念",
-    "slug": "rust概念681"
+    "slug": "rust概念681",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0682",
@@ -14319,7 +15035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念682\n\nRust概念",
-    "slug": "rust概念682"
+    "slug": "rust概念682",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0683",
@@ -14340,7 +15057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念683\n\nRust概念",
-    "slug": "rust概念683"
+    "slug": "rust概念683",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0684",
@@ -14361,7 +15079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念684\n\nRust概念",
-    "slug": "rust概念684"
+    "slug": "rust概念684",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0685",
@@ -14382,7 +15101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念685\n\nRust概念",
-    "slug": "rust概念685"
+    "slug": "rust概念685",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0686",
@@ -14403,7 +15123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念686\n\nRust概念",
-    "slug": "rust概念686"
+    "slug": "rust概念686",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0687",
@@ -14424,7 +15145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念687\n\nRust概念",
-    "slug": "rust概念687"
+    "slug": "rust概念687",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0688",
@@ -14445,7 +15167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念688\n\nRust概念",
-    "slug": "rust概念688"
+    "slug": "rust概念688",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0689",
@@ -14466,7 +15189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念689\n\nRust概念",
-    "slug": "rust概念689"
+    "slug": "rust概念689",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0690",
@@ -14487,7 +15211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念690\n\nRust概念",
-    "slug": "rust概念690"
+    "slug": "rust概念690",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0691",
@@ -14508,7 +15233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念691\n\nRust概念",
-    "slug": "rust概念691"
+    "slug": "rust概念691",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0692",
@@ -14529,7 +15255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念692\n\nRust概念",
-    "slug": "rust概念692"
+    "slug": "rust概念692",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0693",
@@ -14550,7 +15277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念693\n\nRust概念",
-    "slug": "rust概念693"
+    "slug": "rust概念693",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0694",
@@ -14571,7 +15299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念694\n\nRust概念",
-    "slug": "rust概念694"
+    "slug": "rust概念694",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0695",
@@ -14592,7 +15321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念695\n\nRust概念",
-    "slug": "rust概念695"
+    "slug": "rust概念695",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0696",
@@ -14613,7 +15343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念696\n\nRust概念",
-    "slug": "rust概念696"
+    "slug": "rust概念696",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0697",
@@ -14634,7 +15365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念697\n\nRust概念",
-    "slug": "rust概念697"
+    "slug": "rust概念697",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0698",
@@ -14655,7 +15387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念698\n\nRust概念",
-    "slug": "rust概念698"
+    "slug": "rust概念698",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0699",
@@ -14676,7 +15409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念699\n\nRust概念",
-    "slug": "rust概念699"
+    "slug": "rust概念699",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0700",
@@ -14697,7 +15431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念700\n\nRust概念",
-    "slug": "rust概念700"
+    "slug": "rust概念700",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0701",
@@ -14718,7 +15453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念701\n\nRust概念",
-    "slug": "rust概念701"
+    "slug": "rust概念701",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0702",
@@ -14739,7 +15475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念702\n\nRust概念",
-    "slug": "rust概念702"
+    "slug": "rust概念702",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0703",
@@ -14760,7 +15497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念703\n\nRust概念",
-    "slug": "rust概念703"
+    "slug": "rust概念703",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0704",
@@ -14781,7 +15519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念704\n\nRust概念",
-    "slug": "rust概念704"
+    "slug": "rust概念704",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0705",
@@ -14802,7 +15541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念705\n\nRust概念",
-    "slug": "rust概念705"
+    "slug": "rust概念705",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0706",
@@ -14823,7 +15563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念706\n\nRust概念",
-    "slug": "rust概念706"
+    "slug": "rust概念706",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0707",
@@ -14844,7 +15585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念707\n\nRust概念",
-    "slug": "rust概念707"
+    "slug": "rust概念707",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0708",
@@ -14865,7 +15607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念708\n\nRust概念",
-    "slug": "rust概念708"
+    "slug": "rust概念708",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0709",
@@ -14886,7 +15629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念709\n\nRust概念",
-    "slug": "rust概念709"
+    "slug": "rust概念709",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0710",
@@ -14907,7 +15651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念710\n\nRust概念",
-    "slug": "rust概念710"
+    "slug": "rust概念710",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0711",
@@ -14928,7 +15673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念711\n\nRust概念",
-    "slug": "rust概念711"
+    "slug": "rust概念711",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0712",
@@ -14949,7 +15695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念712\n\nRust概念",
-    "slug": "rust概念712"
+    "slug": "rust概念712",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0713",
@@ -14970,7 +15717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念713\n\nRust概念",
-    "slug": "rust概念713"
+    "slug": "rust概念713",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0714",
@@ -14991,7 +15739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念714\n\nRust概念",
-    "slug": "rust概念714"
+    "slug": "rust概念714",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0715",
@@ -15012,7 +15761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念715\n\nRust概念",
-    "slug": "rust概念715"
+    "slug": "rust概念715",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0716",
@@ -15033,7 +15783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念716\n\nRust概念",
-    "slug": "rust概念716"
+    "slug": "rust概念716",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0717",
@@ -15054,7 +15805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念717\n\nRust概念",
-    "slug": "rust概念717"
+    "slug": "rust概念717",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0718",
@@ -15075,7 +15827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念718\n\nRust概念",
-    "slug": "rust概念718"
+    "slug": "rust概念718",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0719",
@@ -15096,7 +15849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念719\n\nRust概念",
-    "slug": "rust概念719"
+    "slug": "rust概念719",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0720",
@@ -15117,7 +15871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念720\n\nRust概念",
-    "slug": "rust概念720"
+    "slug": "rust概念720",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0721",
@@ -15138,7 +15893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念721\n\nRust概念",
-    "slug": "rust概念721"
+    "slug": "rust概念721",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0722",
@@ -15159,7 +15915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念722\n\nRust概念",
-    "slug": "rust概念722"
+    "slug": "rust概念722",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0723",
@@ -15180,7 +15937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念723\n\nRust概念",
-    "slug": "rust概念723"
+    "slug": "rust概念723",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0724",
@@ -15201,7 +15959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念724\n\nRust概念",
-    "slug": "rust概念724"
+    "slug": "rust概念724",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0725",
@@ -15222,7 +15981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念725\n\nRust概念",
-    "slug": "rust概念725"
+    "slug": "rust概念725",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0726",
@@ -15243,7 +16003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念726\n\nRust概念",
-    "slug": "rust概念726"
+    "slug": "rust概念726",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0727",
@@ -15264,7 +16025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念727\n\nRust概念",
-    "slug": "rust概念727"
+    "slug": "rust概念727",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0728",
@@ -15285,7 +16047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念728\n\nRust概念",
-    "slug": "rust概念728"
+    "slug": "rust概念728",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0729",
@@ -15306,7 +16069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念729\n\nRust概念",
-    "slug": "rust概念729"
+    "slug": "rust概念729",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0730",
@@ -15327,7 +16091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念730\n\nRust概念",
-    "slug": "rust概念730"
+    "slug": "rust概念730",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0731",
@@ -15348,7 +16113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念731\n\nRust概念",
-    "slug": "rust概念731"
+    "slug": "rust概念731",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0732",
@@ -15369,7 +16135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念732\n\nRust概念",
-    "slug": "rust概念732"
+    "slug": "rust概念732",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0733",
@@ -15390,7 +16157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念733\n\nRust概念",
-    "slug": "rust概念733"
+    "slug": "rust概念733",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0734",
@@ -15411,7 +16179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念734\n\nRust概念",
-    "slug": "rust概念734"
+    "slug": "rust概念734",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0735",
@@ -15432,7 +16201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust概念735\n\nRust概念",
-    "slug": "rust概念735"
+    "slug": "rust概念735",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0736",
@@ -15453,7 +16223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深736\n\nRust深入",
-    "slug": "rust深736"
+    "slug": "rust深736",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0737",
@@ -15474,7 +16245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深737\n\nRust深入",
-    "slug": "rust深737"
+    "slug": "rust深737",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0738",
@@ -15495,7 +16267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深738\n\nRust深入",
-    "slug": "rust深738"
+    "slug": "rust深738",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0739",
@@ -15516,7 +16289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深739\n\nRust深入",
-    "slug": "rust深739"
+    "slug": "rust深739",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0740",
@@ -15537,7 +16311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深740\n\nRust深入",
-    "slug": "rust深740"
+    "slug": "rust深740",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0741",
@@ -15558,7 +16333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深741\n\nRust深入",
-    "slug": "rust深741"
+    "slug": "rust深741",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0742",
@@ -15579,7 +16355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深742\n\nRust深入",
-    "slug": "rust深742"
+    "slug": "rust深742",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0743",
@@ -15600,7 +16377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深743\n\nRust深入",
-    "slug": "rust深743"
+    "slug": "rust深743",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0744",
@@ -15621,7 +16399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深744\n\nRust深入",
-    "slug": "rust深744"
+    "slug": "rust深744",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0745",
@@ -15642,7 +16421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深745\n\nRust深入",
-    "slug": "rust深745"
+    "slug": "rust深745",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0746",
@@ -15663,7 +16443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深746\n\nRust深入",
-    "slug": "rust深746"
+    "slug": "rust深746",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0747",
@@ -15684,7 +16465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深747\n\nRust深入",
-    "slug": "rust深747"
+    "slug": "rust深747",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0748",
@@ -15705,7 +16487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深748\n\nRust深入",
-    "slug": "rust深748"
+    "slug": "rust深748",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0749",
@@ -15726,7 +16509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深749\n\nRust深入",
-    "slug": "rust深749"
+    "slug": "rust深749",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0750",
@@ -15747,7 +16531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深750\n\nRust深入",
-    "slug": "rust深750"
+    "slug": "rust深750",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0751",
@@ -15768,7 +16553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深751\n\nRust深入",
-    "slug": "rust深751"
+    "slug": "rust深751",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0752",
@@ -15789,7 +16575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深752\n\nRust深入",
-    "slug": "rust深752"
+    "slug": "rust深752",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0753",
@@ -15810,7 +16597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深753\n\nRust深入",
-    "slug": "rust深753"
+    "slug": "rust深753",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0754",
@@ -15831,7 +16619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深754\n\nRust深入",
-    "slug": "rust深754"
+    "slug": "rust深754",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0755",
@@ -15852,7 +16641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深755\n\nRust深入",
-    "slug": "rust深755"
+    "slug": "rust深755",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0756",
@@ -15873,7 +16663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深756\n\nRust深入",
-    "slug": "rust深756"
+    "slug": "rust深756",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0757",
@@ -15894,7 +16685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深757\n\nRust深入",
-    "slug": "rust深757"
+    "slug": "rust深757",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0758",
@@ -15915,7 +16707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深758\n\nRust深入",
-    "slug": "rust深758"
+    "slug": "rust深758",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0759",
@@ -15936,7 +16729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深759\n\nRust深入",
-    "slug": "rust深759"
+    "slug": "rust深759",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0760",
@@ -15957,7 +16751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深760\n\nRust深入",
-    "slug": "rust深760"
+    "slug": "rust深760",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0761",
@@ -15978,7 +16773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深761\n\nRust深入",
-    "slug": "rust深761"
+    "slug": "rust深761",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0762",
@@ -15999,7 +16795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深762\n\nRust深入",
-    "slug": "rust深762"
+    "slug": "rust深762",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0763",
@@ -16020,7 +16817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深763\n\nRust深入",
-    "slug": "rust深763"
+    "slug": "rust深763",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0764",
@@ -16041,7 +16839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深764\n\nRust深入",
-    "slug": "rust深764"
+    "slug": "rust深764",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0765",
@@ -16062,7 +16861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深765\n\nRust深入",
-    "slug": "rust深765"
+    "slug": "rust深765",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0766",
@@ -16083,7 +16883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深766\n\nRust深入",
-    "slug": "rust深766"
+    "slug": "rust深766",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0767",
@@ -16104,7 +16905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深767\n\nRust深入",
-    "slug": "rust深767"
+    "slug": "rust深767",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0768",
@@ -16125,7 +16927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深768\n\nRust深入",
-    "slug": "rust深768"
+    "slug": "rust深768",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0769",
@@ -16146,7 +16949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深769\n\nRust深入",
-    "slug": "rust深769"
+    "slug": "rust深769",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0770",
@@ -16167,7 +16971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深770\n\nRust深入",
-    "slug": "rust深770"
+    "slug": "rust深770",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0771",
@@ -16188,7 +16993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深771\n\nRust深入",
-    "slug": "rust深771"
+    "slug": "rust深771",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0772",
@@ -16209,7 +17015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深772\n\nRust深入",
-    "slug": "rust深772"
+    "slug": "rust深772",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0773",
@@ -16230,7 +17037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深773\n\nRust深入",
-    "slug": "rust深773"
+    "slug": "rust深773",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0774",
@@ -16251,7 +17059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深774\n\nRust深入",
-    "slug": "rust深774"
+    "slug": "rust深774",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0775",
@@ -16272,7 +17081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深775\n\nRust深入",
-    "slug": "rust深775"
+    "slug": "rust深775",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0776",
@@ -16293,7 +17103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深776\n\nRust深入",
-    "slug": "rust深776"
+    "slug": "rust深776",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0777",
@@ -16314,7 +17125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深777\n\nRust深入",
-    "slug": "rust深777"
+    "slug": "rust深777",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0778",
@@ -16335,7 +17147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深778\n\nRust深入",
-    "slug": "rust深778"
+    "slug": "rust深778",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0779",
@@ -16356,7 +17169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深779\n\nRust深入",
-    "slug": "rust深779"
+    "slug": "rust深779",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0780",
@@ -16377,7 +17191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深780\n\nRust深入",
-    "slug": "rust深780"
+    "slug": "rust深780",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0781",
@@ -16398,7 +17213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深781\n\nRust深入",
-    "slug": "rust深781"
+    "slug": "rust深781",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0782",
@@ -16419,7 +17235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深782\n\nRust深入",
-    "slug": "rust深782"
+    "slug": "rust深782",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0783",
@@ -16440,7 +17257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深783\n\nRust深入",
-    "slug": "rust深783"
+    "slug": "rust深783",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0784",
@@ -16461,7 +17279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深784\n\nRust深入",
-    "slug": "rust深784"
+    "slug": "rust深784",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0785",
@@ -16482,7 +17301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深785\n\nRust深入",
-    "slug": "rust深785"
+    "slug": "rust深785",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0786",
@@ -16503,7 +17323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深786\n\nRust深入",
-    "slug": "rust深786"
+    "slug": "rust深786",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0787",
@@ -16524,7 +17345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深787\n\nRust深入",
-    "slug": "rust深787"
+    "slug": "rust深787",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0788",
@@ -16545,7 +17367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深788\n\nRust深入",
-    "slug": "rust深788"
+    "slug": "rust深788",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0789",
@@ -16566,7 +17389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深789\n\nRust深入",
-    "slug": "rust深789"
+    "slug": "rust深789",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0790",
@@ -16587,7 +17411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深790\n\nRust深入",
-    "slug": "rust深790"
+    "slug": "rust深790",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0791",
@@ -16608,7 +17433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深791\n\nRust深入",
-    "slug": "rust深791"
+    "slug": "rust深791",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0792",
@@ -16629,7 +17455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深792\n\nRust深入",
-    "slug": "rust深792"
+    "slug": "rust深792",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0793",
@@ -16650,7 +17477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深793\n\nRust深入",
-    "slug": "rust深793"
+    "slug": "rust深793",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0794",
@@ -16671,7 +17499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深794\n\nRust深入",
-    "slug": "rust深794"
+    "slug": "rust深794",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0795",
@@ -16692,7 +17521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深795\n\nRust深入",
-    "slug": "rust深795"
+    "slug": "rust深795",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0796",
@@ -16713,7 +17543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深796\n\nRust深入",
-    "slug": "rust深796"
+    "slug": "rust深796",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0797",
@@ -16734,7 +17565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深797\n\nRust深入",
-    "slug": "rust深797"
+    "slug": "rust深797",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0798",
@@ -16755,7 +17587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深798\n\nRust深入",
-    "slug": "rust深798"
+    "slug": "rust深798",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0799",
@@ -16776,7 +17609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深799\n\nRust深入",
-    "slug": "rust深799"
+    "slug": "rust深799",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0800",
@@ -16797,7 +17631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深800\n\nRust深入",
-    "slug": "rust深800"
+    "slug": "rust深800",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0801",
@@ -16818,7 +17653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深801\n\nRust深入",
-    "slug": "rust深801"
+    "slug": "rust深801",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0802",
@@ -16839,7 +17675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深802\n\nRust深入",
-    "slug": "rust深802"
+    "slug": "rust深802",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0803",
@@ -16860,7 +17697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深803\n\nRust深入",
-    "slug": "rust深803"
+    "slug": "rust深803",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0804",
@@ -16881,7 +17719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深804\n\nRust深入",
-    "slug": "rust深804"
+    "slug": "rust深804",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0805",
@@ -16902,7 +17741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深805\n\nRust深入",
-    "slug": "rust深805"
+    "slug": "rust深805",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0806",
@@ -16923,7 +17763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深806\n\nRust深入",
-    "slug": "rust深806"
+    "slug": "rust深806",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0807",
@@ -16944,7 +17785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深807\n\nRust深入",
-    "slug": "rust深807"
+    "slug": "rust深807",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0808",
@@ -16965,7 +17807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深808\n\nRust深入",
-    "slug": "rust深808"
+    "slug": "rust深808",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0809",
@@ -16986,7 +17829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深809\n\nRust深入",
-    "slug": "rust深809"
+    "slug": "rust深809",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0810",
@@ -17007,7 +17851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深810\n\nRust深入",
-    "slug": "rust深810"
+    "slug": "rust深810",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0811",
@@ -17028,7 +17873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深811\n\nRust深入",
-    "slug": "rust深811"
+    "slug": "rust深811",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0812",
@@ -17049,7 +17895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深812\n\nRust深入",
-    "slug": "rust深812"
+    "slug": "rust深812",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0813",
@@ -17070,7 +17917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深813\n\nRust深入",
-    "slug": "rust深813"
+    "slug": "rust深813",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0814",
@@ -17091,7 +17939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深814\n\nRust深入",
-    "slug": "rust深814"
+    "slug": "rust深814",
+    "editorialStatus": "draft"
   },
   {
     "id": "rs-kp-0815",
@@ -17112,6 +17961,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Rust深815\n\nRust深入",
-    "slug": "rust深815"
+    "slug": "rust深815",
+    "editorialStatus": "draft"
   }
 ]
